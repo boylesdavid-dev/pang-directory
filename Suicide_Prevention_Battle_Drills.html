@@ -1,0 +1,881 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suicide Prevention Battle Drills</title>
+<meta name="description" content="Suicide prevention battle drills for PAARNG leaders, Platoon through Command: ideation, attempts, prior attempts discovered, and death by suicide.">
+<style>
+:root{--navy:#1f2a44;--navy2:#2c3a5c;--red:#9b1c1c;--bg:#f5f6f8;--card:#fff;--ink:#1b1f27;--muted:#5a6170;--line:#d6dae1;--zebra:#f0f2f6}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.crisis{position:sticky;top:0;z-index:10;background:var(--red);color:#fff;padding:10px 16px;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;justify-content:center;font-weight:700;font-size:15px}
+.crisis a{color:#fff;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:6px 14px;text-decoration:none;white-space:nowrap}
+.crisis a:hover{background:rgba(255,255,255,.28)}
+header{background:var(--navy);color:#fff;padding:28px 16px 22px}
+header .in,main,nav .in{max-width:960px;margin:0 auto}
+header h1{margin:0 0 4px;font-size:clamp(24px,5vw,34px);line-height:1.15}
+header p{margin:0;opacity:.85;font-size:15px}
+nav{background:var(--navy2)}
+nav .in{display:flex;gap:4px;overflow-x:auto;padding:6px 12px;scrollbar-width:none}
+nav a{color:#fff;text-decoration:none;font-size:14px;font-weight:600;padding:6px 12px;border-radius:6px;white-space:nowrap}
+nav a:hover{background:rgba(255,255,255,.14)}
+main{padding:20px 16px 48px}
+section.level2{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin:0 0 20px;scroll-margin-top:100px}
+h2{margin:0 0 12px;color:var(--navy);font-size:clamp(20px,4vw,26px);border-bottom:3px solid var(--navy);padding-bottom:8px}
+section[id^="battle-drill"] h2{border-color:var(--red)}
+h3{color:var(--navy);font-size:18px;margin:24px 0 8px}
+p{margin:0 0 12px}
+ul,ol{padding-left:22px;margin:0 0 14px}
+li{margin:4px 0}
+li ul{margin:4px 0}
+.tw{overflow-x:auto;margin:0 0 16px;border:1px solid var(--line);border-radius:8px;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:14.5px}
+th{background:var(--navy);color:#fff;text-align:left;padding:9px 10px;font-weight:700}
+td{padding:9px 10px;border-top:1px solid var(--line);vertical-align:top}
+tr:nth-child(even) td{background:var(--zebra)}
+td:first-child{font-weight:600}
+ul.task-list{list-style:none;padding-left:4px}
+.task-list li{display:flex;gap:10px;align-items:flex-start}
+.task-list input{width:20px;height:20px;margin-top:2px;accent-color:var(--navy);flex:none}
+footer{max-width:960px;margin:0 auto;padding:0 16px 40px;color:var(--muted);font-size:13px;text-align:center}
+@media (max-width:600px){body{font-size:15.5px}section.level2{padding:16px 14px;border-radius:10px}.crisis{font-size:13.5px;padding:8px 10px}}
+@media print{.crisis,nav{position:static}nav{display:none}body{background:#fff}section.level2{border:none;padding:0;page-break-before:always}section.level2:first-of-type{page-break-before:auto}table{min-width:0}.tw{overflow:visible;border:none}th{background:#1f2a44!important;color:#fff!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.crisis{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+@media (prefers-color-scheme:dark){:root{--bg:#12151b;--card:#1b2029;--ink:#e6e9ef;--muted:#9aa2b1;--line:#323947;--zebra:#212734}h2,h3{color:#c9d4ec}h2{border-color:#c9d4ec}th{background:#2c3a5c}}
+
+.bars{position:sticky;top:0;z-index:10}
+.crisis,nav{position:static}
+section.level2{scroll-margin-top:110px}
+td:empty::after{content:"";display:inline-block;min-height:1em}
+@media (max-width:600px){
+ .crisis .lbl{display:none}
+ .crisis{flex-wrap:nowrap;gap:6px;padding:8px 8px}
+ .crisis a{padding:6px 10px;font-size:13px}
+ nav .in{padding:4px 8px}
+ nav a{font-size:13px;padding:6px 9px}
+ .tw{border:none;overflow:visible}
+ table{min-width:0;font-size:14.5px}
+ thead{display:none}
+ table,tbody,tr,td{display:block;width:100%}
+ tr{border:1px solid var(--line);border-radius:8px;margin:0 0 10px;overflow:hidden;background:var(--card)}
+ tr:nth-child(even) td{background:transparent}
+ td{border-top:1px solid var(--line);padding:8px 12px}
+ td:first-child{border-top:none;background:var(--navy)!important;color:#fff}
+ td:not(:first-child)::before{content:attr(data-label);display:block;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.03em;color:var(--muted);margin-bottom:2px}
+ td:empty{display:none}
+ section.level2{scroll-margin-top:96px}
+}
+.chap{border-left:5px solid #b08d2f;background:#fbf6e8;border-radius:8px;padding:14px 16px 4px;margin:0 0 18px}
+@media (prefers-color-scheme:dark){.chap{background:#2a2617;border-color:#d4b25a}}
+</style>
+</head>
+<body>
+<header><div class="in">
+<h1>Suicide Prevention Battle Drills</h1>
+<p>Platoon Through Command &nbsp;|&nbsp; Pennsylvania Army National Guard &nbsp;|&nbsp; As of 23 October 2026</p>
+</div></header>
+<div class="bars"><div class="crisis" role="region" aria-label="Crisis contacts">
+<span class="lbl">In crisis now:</span>
+<a href="tel:911">Call 911</a>
+<a href="tel:988">Call 988, press 1</a>
+<a href="sms:838255">Text 838255</a>
+</div>
+<nav aria-label="Sections"><div class="in"><a href="#purpose-and-use">Purpose</a><a href="#battle-drill-1-suicidal-ideation">BD 1: Ideation</a><a href="#battle-drill-2-suicide-attempt-in-progress-or-just-occurred">BD 2: Attempt</a><a href="#battle-drill-3-prior-attempt-discovered-after-the-fact">BD 3: Prior Attempt</a><a href="#battle-drill-4-death-by-suicide">BD 4: Death</a><a href="#resources-and-roles">Resources</a><a href="#reporting-and-leader-follow-up-checklist">Reporting &amp; Checklists</a></div></nav></div>
+<main>
+<section id="purpose-and-use" class="level2">
+<h2>Purpose and Use</h2>
+<p>These four battle drills give leaders at every echelon, from Team Leader through Company, Battalion, Brigade, and JFHQ command, a rehearsed, step-by-step response to suicidal behavior, built on Ask, Care, Escort (ACE) and SIR reporting IAW PMR 190-45.</p>
+<div class="tw"><table>
+<thead>
+<tr class="header">
+<th>Drill</th>
+<th>Trigger</th>
+<th>First Priority</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-label="Drill">BD 1 — Suicidal Ideation</td>
+<td data-label="Trigger">Soldier states, writes, texts, or posts thoughts of suicide, or a buddy reports it</td>
+<td data-label="First Priority">Stay with the Soldier; ACE</td>
+</tr>
+<tr class="even">
+<td data-label="Drill">BD 2 — Attempt in Progress / Just Occurred</td>
+<td data-label="Trigger">Soldier has harmed self, is actively attempting, or has means in hand</td>
+<td data-label="First Priority">Life safety: 911 and first aid</td>
+</tr>
+<tr class="odd">
+<td data-label="Drill">BD 3 — Prior Attempt Discovered</td>
+<td data-label="Trigger">Leader learns of an attempt that happened days, weeks, or months ago</td>
+<td data-label="First Priority">Assess current safety; report</td>
+</tr>
+<tr class="even">
+<td data-label="Drill">BD 4 — Death by Suicide</td>
+<td data-label="Trigger">Soldier is found or reported dead and suicide is suspected</td>
+<td data-label="First Priority">911; protect the scene; official family notification; care for survivors</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Who executes:</strong> The first leader or Soldier on scene executes immediate actions. The platoon owns the Soldier-level follow-up. The company command team owns reporting and duty decisions. Battalion, Brigade, and JFHQ resource the response, track it, and care for the unit. Each drill has an Actions by Echelon table showing what every level does.</p>
+<p><strong>Principles that apply to every drill:</strong></p>
+<ul>
+<li><strong>Never leave the Soldier alone.</strong> Physical or phone contact until a warm handoff to a competent authority.</li>
+<li><strong>Ask directly.</strong> Use the word "suicide." Asking does not plant the idea.</li>
+<li><strong>Use the Unit Chaplain from the first minute.</strong> Any leader at any echelon may call the chaplain to support the initial assessment or to conduct it. Do not wait for the SIR or the commander.</li>
+<li><strong>Separate from lethal means.</strong> Weapons, ammunition, medications, sharp objects, vehicle keys.</li>
+<li><strong>Need-to-know privacy.</strong> Inform only the chain of command and helping professionals. Do not discuss in formation, group chats, or with peers.</li>
+<li><strong>No stigma, no punishment.</strong> Seeking help is a sign of strength and is not, by itself, adverse to a career.</li>
+<li><strong>Guard reality.</strong> Soldiers go home after drill. No at-risk Soldier is released to an empty home or allowed to drive alone.</li>
+<li><strong>Rehearse.</strong> Run these drills at least quarterly during drill, as you would any other battle drill. Include the unit ministry team in the rehearsal.</li>
+</ul>
+</section>
+<section id="battle-drill-1-suicidal-ideation" class="level2">
+<h2>Battle Drill 1: Suicidal Ideation</h2>
+<p><strong>Condition:</strong> A Soldier expresses thoughts of suicide in person, by phone, text, or social media, or a buddy, family member, or employer reports concern. Warning signs include talk of being a burden, giving away possessions, saying goodbye, sudden calm after distress, or increased alcohol use.</p>
+<p><strong>Standard:</strong> The Soldier is never left alone, is separated from lethal means, and is handed off to a chaplain, RSW/LCSW, BHO, or emergency services. The command team submits an SIR IAW PMR 190-45.</p>
+<div class="chap"><p><strong>Chaplain in the initial assessment:</strong> Call the Unit Chaplain as soon as you learn of the concern, at the same time you notify the chain. Leaders may use the chaplain in two ways:</p>
+<ul>
+<li><strong>Support:</strong> The chaplain stands with you, or joins the call, while you ASK and assess.</li>
+<li><strong>Assessment:</strong> The chaplain conducts the initial ASK and risk assessment for you. Use this when you are unsure how to ask, the Soldier is more open with the chaplain, or the Soldier fears career consequences.</li>
+</ul>
+<p>In 1A, bring the chaplain to the Soldier. In 1B, conference the chaplain into the call. The chaplain's privileged communication often helps the Soldier speak openly; the chaplain then helps connect the Soldier to the RSW/LCSW, BHO, or emergency care. The leader still owns notification and the SIR based on what the leader knows. If the Unit Chaplain is unavailable, call the BN or BDE Chaplain, or the State Chaplain's office.</p></div>
+<section id="immediate-actions-choose-the-track" class="level3">
+<h3>Immediate Actions: Choose the Track</h3>
+<p>Use <strong>1A</strong> when the Soldier is physically with you. Use <strong>1B</strong> when the Soldier is anywhere else: on the phone, by text or social media, or reported by a family member, peer, or employer. The ASK questions are the same. How you keep contact, separate means, and hand off is different.</p>
+<div class="tw"><table>
+<thead>
+<tr class="header">
+<th>Factor</th>
+<th>1A: Soldier Present</th>
+<th>1B: Soldier Not Present</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-label="Factor">Where</td>
+<td data-label="1A: Soldier Present">Drill, AT, armory, on orders, unit event</td>
+<td data-label="1B: Soldier Not Present">Home, work, traveling, location unknown</td>
+</tr>
+<tr class="even">
+<td data-label="Factor">Contact</td>
+<td data-label="1A: Soldier Present">Eyes on, never alone</td>
+<td data-label="1B: Soldier Not Present">Live voice on the phone, never hang up first</td>
+</tr>
+<tr class="odd">
+<td data-label="Factor">Lethal means</td>
+<td data-label="1A: Soldier Present">Leader removes them if safe</td>
+<td data-label="1B: Soldier Not Present">Soldier or person on scene moves them away; police if a weapon is in hand</td>
+</tr>
+<tr class="even">
+<td data-label="Factor">Emergency</td>
+<td data-label="1A: Soldier Present">Escort to ER or call 911 to your location</td>
+<td data-label="1B: Soldier Not Present">911 welfare check to the Soldier's location</td>
+</tr>
+<tr class="odd">
+<td data-label="Factor">Handoff</td>
+<td data-label="1A: Soldier Present">Chaplain or RSW/LCSW in person</td>
+<td data-label="1B: Soldier Not Present">988 or RSW/DPH warm line conferenced in; trusted person physically with the Soldier</td>
+</tr>
+</tbody>
+</table></div>
+</section>
+<section id="1a-soldier-is-present" class="level3">
+<h3>1A: Soldier Is Present</h3>
+<ol type="1">
+<li><strong>ASK directly and privately.</strong> Move to a quiet space away from formation. Ask:
+<ul>
+<li>"Are you thinking about killing yourself?"</li>
+<li>"Do you have a plan?"</li>
+<li>"Do you have access to a weapon, pills, or other means right now?"</li>
+<li>Never ask "You're not thinking of doing something stupid, are you?"</li>
+</ul></li>
+<li><strong>CARE and reduce risk.</strong> Calmly remove weapons, ammunition, knives, medications, and keys if safe to do so. Listen without judging, lecturing, or debating. Say: "I hear you. You are not alone, and we will get through this together."</li>
+<li><strong>Assess urgency.</strong>
+<ul>
+<li>Plan, means, or intent now → <strong>imminent risk:</strong> call 911 or escort directly to the nearest ER.</li>
+<li>Thoughts without plan or intent → <strong>elevated risk:</strong> continue to Step 4.</li>
+</ul></li>
+<li><strong>ESCORT with constant contact.</strong> No unescorted trips to the POV, latrine, locker, or quarters. Assign a battle buddy if you must step away.</li>
+<li><strong>Warm handoff in person.</strong> Walk the Soldier to the Unit Chaplain and/or RSW/LCSW. Stay until they take over.</li>
+<li><strong>Notify the chain.</strong> Squad Leader → PSG/PL → Commander/1SG and Readiness NCO immediately. The command team submits the SIR.</li>
+<li><strong>Release only by warm handoff.</strong> If the Soldier is not admitted, do not release to an empty home or let them drive alone. Brief the spouse, parent, or trusted contact on the risk, the safety plan, and crisis numbers. Confirm firearms and medications are locked or held by a trusted person.</li>
+</ol>
+</section>
+<section id="1b-soldier-is-not-present" class="level3">
+<h3>1B: Soldier Is Not Present</h3>
+<ol type="1">
+<li><strong>Make live voice contact now.</strong> Call immediately. Do not answer only by text or comment. If the warning came by text or post, screenshot it for the SIR and do not share it.</li>
+<li><strong>Locate the Soldier.</strong> Ask: "Where are you right now?" and "Who is with you?" Get the full address. If the Soldier will not say, the Readiness NCO pulls the home address and emergency contact from unit records.</li>
+<li><strong>ASK directly.</strong> Same three questions as 1A: thoughts, plan, means.</li>
+<li><strong>Keep them on the line.</strong> Never hang up first. A second leader or a second phone makes the other calls at the same time.</li>
+<li><strong>Assess urgency.</strong>
+<ul>
+<li>Plan, means, or intent, <strong>or</strong> you lose contact or cannot reach them → <strong>imminent risk:</strong> call 911 and ask for a welfare check at the Soldier's location. If they are in another county or state, ask dispatch to transfer you. Tell dispatch it is a suicide risk and whether firearms are present.</li>
+<li>Thoughts without plan or intent → <strong>elevated risk:</strong> continue to Step 6.</li>
+</ul></li>
+<li><strong>Separate from means at a distance.</strong> Ask the Soldier to put the weapon, ammunition, or pills in another room, a locked safe, or a car trunk, or to hand them to someone with them. Ask the trusted person on scene to secure them. Never ask anyone to take a weapon from a person in crisis; that is for law enforcement.</li>
+<li><strong>Get someone to them.</strong> Ask the spouse, parent, or emergency contact to go to or stay with the Soldier, only if it is safe. A nearby battle buddy or leader may go, but never alone and never when a weapon is in hand.</li>
+<li><strong>Warm handoff by phone.</strong> Conference in the Unit Chaplain, 988 (press 1), or the RSW/DPH warm line while you stay on. Stay on until the Soldier is talking with the crisis counselor, police or EMS arrive, or a briefed trusted person is physically with them.</li>
+<li><strong>Notify the chain.</strong> Squad Leader → PSG/PL → Commander/1SG and Readiness NCO immediately. Include the Soldier's location and who is with them. The command team submits the SIR.</li>
+<li><strong>Close the loop the same day.</strong> Call the Soldier back within a few hours and again the next day. The Chaplain and RSW/LCSW reach out within 24 hours. Set up an in-person visit by a leader and the chaplain when feasible.</li>
+</ol>
+<p><strong>Report from a third party and you cannot reach the Soldier:</strong> keep calling and texting, call the emergency contact, request a 911 welfare check at the last known address, and notify the command team. Do not wait for the Soldier to call back.</p>
+</section>
+<section id="follow-up-actions" class="level3">
+<h3>Follow-Up Actions</h3>
+<div class="tw"><table>
+<thead>
+<tr class="header">
+<th>When</th>
+<th>Action</th>
+<th>Owner</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-label="When">Within 24 hrs</td>
+<td data-label="Action">SIR submitted IAW PMR 190-45 with known details (thoughts, plan, means, actions taken)</td>
+<td data-label="Owner">Commander / Readiness NCO</td>
+</tr>
+<tr class="even">
+<td data-label="When">Within 24 hrs</td>
+<td data-label="Action">Referral to J9 and behavioral health; RSW/LCSW completes risk assessment and safety plan</td>
+<td data-label="Owner">PSG / Chaplain</td>
+</tr>
+<tr class="odd">
+<td data-label="When">Within 72 hrs</td>
+<td data-label="Action">Leader contacts the Soldier and the support person; confirms appointment attended and means still secured</td>
+<td data-label="Owner">Squad Leader</td>
+</tr>
+<tr class="even">
+<td data-label="When">First 30 days</td>
+<td data-label="Action">Check-ins at least twice weekly (e.g., Tue/Thu call or text) using the three baseline questions</td>
+<td data-label="Owner">Squad Leader</td>
+</tr>
+<tr class="odd">
+<td data-label="When">First 30 days</td>
+<td data-label="Action">Chaplain pastoral follow-up; Soldier offered ongoing counseling</td>
+<td data-label="Owner">Chaplain</td>
+</tr>
+<tr class="even">
+<td data-label="When">Each drill</td>
+<td data-label="Action">Private check-in on arrival; weapons and duty assignment reviewed with BHO/RSW input</td>
+<td data-label="Owner">PSG / PL</td>
+</tr>
+<tr class="odd">
+<td data-label="When">30 / 60 / 90 days</td>
+<td data-label="Action">Status review with command team and RSW; decide to continue or step down monitoring</td>
+<td data-label="Owner">Commander</td>
+</tr>
+</tbody>
+</table></div>
+</section>
+<section id="actions-by-echelon" class="level3">
+<h3>Actions by Echelon</h3>
+<div class="tw"><table>
+<thead>
+<tr class="header">
+<th>Echelon</th>
+<th>Immediate (first 24 hrs)</th>
+<th>Follow-Up</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-label="Echelon">Platoon (TL, SL, PSG, PL)</td>
+<td data-label="Immediate (first 24 hrs)">Execute ACE; warm handoff; notify the company command team within minutes</td>
+<td data-label="Follow-Up">Own inter-drill check-ins and the Soldier tracker; report changes to the company</td>
+</tr>
+<tr class="even">
+<td data-label="Echelon">Company (CDR, 1SG, Readiness NCO)</td>
+<td data-label="Immediate (first 24 hrs)">Submit SIR IAW PMR 190-45; confirm chaplain and RSW/LCSW engaged; decide on duty weapon access</td>
+<td data-label="Follow-Up">Assign the check-in leader; run 30/60/90-day reviews; approve return-to-duty plan with BHO input</td>
+</tr>
+<tr class="odd">
+<td data-label="Echelon">Battalion (CDR, CSM, BN Chaplain, S1)</td>
+<td data-label="Immediate (first 24 hrs)">Receive SIR; BN Commander or CSM contacts the company commander; BN Chaplain supports the company chaplain</td>
+<td data-label="Follow-Up">Place the Soldier on the BN high-risk roster (need-to-know); confirm resources are reaching the company; review at each drill</td>
+</tr>
+<tr class="even">
+<td data-label="Echelon">Brigade (CDR, CSM, BDE Chaplain, BHO)</td>
+<td data-label="Immediate (first 24 hrs)">Receive SIR per CCIR; BDE BHO consults on risk and duty limits</td>
+<td data-label="Follow-Up">Track high-risk cases across battalions; push BHO and RSW coverage where needed; watch for trends</td>
+</tr>
+<tr class="odd">
+<td data-label="Echelon">JFHQ / State Command (DPH, Suicide Prevention Program Manager, State Chaplain, J1, J9)</td>
+<td data-label="Immediate (first 24 hrs)">DPH and SPM receive the report; DPH warm line available to leaders</td>
+<td data-label="Follow-Up">Ensure case management and civilian care referral; J9 supports stressors; quarterly trend analysis to the command group</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Three baseline check-in questions:</strong></p>
+<ol type="1">
+<li>"How are your stress levels and your civilian work and home life right now?"</li>
+<li>"Are you staying connected with your battle buddy or support team?"</li>
+<li>"Is there anything leadership or the unit can help you navigate this week?"</li>
+</ol>
+<p>Address underlying stressors through the right resource: finances, employment, relationships, legal, or housing (see Resources).</p>
+</section>
+</section>
+<section id="battle-drill-2-suicide-attempt-in-progress-or-just-occurred" class="level2">
+<h2>Battle Drill 2: Suicide Attempt in Progress or Just Occurred</h2>
+<p><strong>Condition:</strong> A Soldier is actively attempting suicide, has just harmed themselves, or is holding lethal means with stated intent. This applies on drill, on orders, or between drills by phone.</p>
+<p><strong>Standard:</strong> Life safety is secured, emergency medical care is reached, the scene is made safe, and the command team submits an SIR IAW PMR 190-45.</p>
+<div class="chap"><p><strong>Chaplain in the initial assessment:</strong> Life safety comes first; the chaplain never replaces 911 or first aid. Once 911 is called, any leader calls the Unit Chaplain directly. Leaders may use the chaplain in two ways:</p>
+<ul>
+<li><strong>Support:</strong> The chaplain stays with the Soldier until EMS takes over, rides along or meets the Soldier at the ER, and supports the leader on scene.</li>
+<li><strong>Assessment:</strong> The chaplain makes the initial assessment of witnesses, close peers, and the family, and tells the leader who needs RSW/BHO follow-up.</li>
+</ul>
+<p>If the Unit Chaplain is unavailable, call the BN or BDE Chaplain, or the State Chaplain's office.</p></div>
+<section id="immediate-actions-first-soldier-or-leader-on-scene" class="level3">
+<h3>Immediate Actions (First Soldier or Leader on Scene)</h3>
+<ol type="1">
+<li><strong>Call 911 now.</strong> Give the location, the method if known, and whether a weapon is present. Direct a second Soldier to meet EMS and guide them in.</li>
+<li><strong>Render first aid</strong> if trained and safe: bleeding control, tourniquet, CPR, recovery position. For overdose, collect the pill bottles or substance for EMS.</li>
+<li><strong>Secure the scene.</strong> If a weapon is present and the Soldier will not release it, do not physically struggle. Keep distance, keep talking, and wait for law enforcement. Remove any remaining hazards once safe.</li>
+<li><strong>Stay with the Soldier (ACE).</strong> Talk calmly. Do not leave them alone, even after EMS arrives. A leader or battle buddy rides along or follows to the ER.</li>
+<li><strong>Remote or by phone:</strong> Keep the Soldier on the line. Use a second phone to call 911 with their address. Call their emergency contact to go to the location only if it is safe.</li>
+<li><strong>Notify the command team immediately.</strong> Commander, 1SG, and Readiness NCO. Any leader may call the Unit Chaplain directly; do not wait for the commander. The commander notifies the RSW/BHO.</li>
+<li><strong>Protect the other Soldiers.</strong> Clear witnesses from the area. Assign a leader to stay with them. The chaplain and RSW provide immediate support.</li>
+<li><strong>Preserve information.</strong> Note the time, location, method, actions taken, and witnesses for the SIR. Do not post, photograph, or share details.</li>
+</ol>
+</section>
+<section id="follow-up-actions-1" class="level3">
+<h3>Follow-Up Actions</h3>
+<div class="tw"><table>
+<thead>
+<tr class="header">
+<th>When</th>
+<th>Action</th>
+<th>Owner</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-label="When">Immediately</td>
+<td data-label="Action">SIR submitted IAW PMR 190-45</td>
+<td data-label="Owner">Commander / Readiness NCO</td>
+</tr>
+<tr class="even">
+<td data-label="When">Same day</td>
+<td data-label="Action">Next of kin / emergency contact informed (if not already present), with the Soldier's consent where possible</td>
+<td data-label="Owner">Commander</td>
+</tr>
+<tr class="odd">
+<td data-label="When">Same day</td>
+<td data-label="Action">Chaplain visits the Soldier at the hospital and supports the family</td>
+<td data-label="Owner">Chaplain</td>
+</tr>
+<tr class="even">
+<td data-label="When">24–48 hrs</td>
+<td data-label="Action">Witnesses and close peers offered a group or individual debrief with the chaplain and RSW/BHO; screen for distress</td>
+<td data-label="Owner">PSG / Chaplain / RSW</td>
+</tr>
+<tr class="odd">
+<td data-label="When">Before discharge</td>
+<td data-label="Action">Leader and RSW coordinate with hospital discharge planning; warm handoff to family; lethal means secured at home</td>
+<td data-label="Owner">PL / RSW</td>
+</tr>
+<tr class="even">
+<td data-label="When">Within 72 hrs of discharge</td>
+<td data-label="Action">First leader contact; referral to J9, Psychological Health, and ongoing outpatient care confirmed</td>
+<td data-label="Owner">PSG / RSW</td>
+</tr>
+<tr class="odd">
+<td data-label="When">First 90 days</td>
+<td data-label="Action">High-risk window. Check-ins at least twice weekly; contact on every missed appointment</td>
+<td data-label="Owner">Squad Leader</td>
+</tr>
+<tr class="even">
+<td data-label="When">Return to drill</td>
+<td data-label="Action">Reintegration plan with the RSW/BHO: duty limits, weapons access, a designated battle buddy, a private return (no announcement)</td>
+<td data-label="Owner">Commander / 1SG</td>
+</tr>
+<tr class="odd">
+<td data-label="When">30 / 60 / 90 days</td>
+<td data-label="Action">Command team status review with RSW and chaplain</td>
+<td data-label="Owner">Commander</td>
+</tr>
+</tbody>
+</table></div>
+</section>
+<section id="actions-by-echelon-1" class="level3">
+<h3>Actions by Echelon</h3>
+<div class="tw"><table>
+<thead>
+<tr class="header">
+<th>Echelon</th>
+<th>Immediate (first 24 hrs)</th>
+<th>Follow-Up</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-label="Echelon">Platoon (TL, SL, PSG, PL)</td>
+<td data-label="Immediate (first 24 hrs)">911, first aid, secure the scene; stay with the Soldier; care for witnesses; notify the company immediately</td>
+<td data-label="Follow-Up">Own check-ins for 90 days; contact on every missed appointment; designated battle buddy at drill</td>
+</tr>
+<tr class="even">
+<td data-label="Echelon">Company (CDR, 1SG, Readiness NCO)</td>
+<td data-label="Immediate (first 24 hrs)">Submit SIR immediately; notify NOK/emergency contact; send chaplain and RSW to hospital and to witnesses</td>
+<td data-label="Follow-Up">Discharge coordination; reintegration plan; secure duty weapon access; 30/60/90-day reviews</td>
+</tr>
+<tr class="odd">
+<td data-label="Echelon">Battalion (CDR, CSM, BN Chaplain, S1)</td>
+<td data-label="Immediate (first 24 hrs)">BN Commander informed immediately; BN Commander or CSM calls the company commander and offers support; BN Chaplain responds to unit</td>
+<td data-label="Follow-Up">BN Commander or CSM personal contact with the Soldier and family when appropriate; ensure postvention for the company; track at each drill</td>
+</tr>
+<tr class="even">
+<td data-label="Echelon">Brigade (CDR, CSM, BDE Chaplain, BHO)</td>
+<td data-label="Immediate (first 24 hrs)">BDE Commander informed per CCIR; BDE BHO and Chaplain deploy to support if needed</td>
+<td data-label="Follow-Up">BHO input on fitness for duty and weapons; monitor for clusters across the brigade</td>
+</tr>
+<tr class="odd">
+<td data-label="Echelon">JFHQ / State Command (TAG/command group, DPH, SPM, State Chaplain, J1, J9, PAO)</td>
+<td data-label="Immediate (first 24 hrs)">Command group notified per CCIR; DPH coordinates clinical response; State Chaplain supports unit chaplains</td>
+<td data-label="Follow-Up">Postvention team for the unit if requested; case management through recovery; PAO handles any media inquiry; lessons learned into state training</td>
+</tr>
+</tbody>
+</table></div>
+<p>Postvention for the unit: watch for copycat risk among close friends, the squad, and Soldiers with prior attempts. Re-brief the 988 Lifeline and ACE at the next formation, without naming the Soldier.</p>
+</section>
+</section>
+<section id="battle-drill-3-prior-attempt-discovered-after-the-fact" class="level2">
+<h2>Battle Drill 3: Prior Attempt Discovered After the Fact</h2>
+<p><strong>Condition:</strong> A leader learns that a Soldier attempted suicide at some point in the past (days, weeks, or months). Sources include the Soldier, family, a peer, a civilian employer, medical records, or social media. The Soldier may now appear stable.</p>
+<p><strong>Standard:</strong> Current risk is assessed the same day, the Soldier is connected to care, the attempt is reported through the chain and by SIR IAW PMR 190-45, and the Soldier is treated with dignity, not suspicion.</p>
+<div class="chap"><p><strong>Chaplain in the initial assessment:</strong> A discovered prior attempt is often the hardest conversation for a leader to start, and the Soldier may fear career consequences. Call the Unit Chaplain before or at the same-day contact. Leaders may use the chaplain in two ways:</p>
+<ul>
+<li><strong>Support:</strong> The chaplain joins the leader for the same-day conversation.</li>
+<li><strong>Assessment:</strong> The chaplain makes the first contact and conducts the initial assessment of current risk, then helps connect the Soldier to the RSW/LCSW or BHO.</li>
+</ul>
+<p>The leader still owns notification and the SIR based on what the leader knows. If the Unit Chaplain is unavailable, call the BN or BDE Chaplain, or the State Chaplain's office.</p></div>
+<section id="immediate-actions-leader-who-learns-of-the-attempt" class="level3">
+<h3>Immediate Actions (Leader Who Learns of the Attempt)</h3>
+<ol type="1">
+<li><strong>Make contact the same day.</strong> In person if possible, otherwise by phone. Do not wait for the next drill.</li>
+<li><strong>Assess current safety (ASK).</strong> "I learned you went through something serious. I care about you. Are you having thoughts of suicide now? Do you have a plan or access to means?"
+<ul>
+<li>Current thoughts, plan, or means → execute <strong>Battle Drill 1</strong> (or <strong>Battle Drill 2</strong> if in progress).</li>
+<li>No current risk → continue to Step 3.</li>
+</ul></li>
+<li><strong>CARE.</strong> Thank the Soldier for talking with you. Do not express anger that they did not report it, and do not question why. Ask: "What helped you get through it? Who is supporting you now?"</li>
+<li><strong>Ask about care since the attempt.</strong> Were they seen at an ER or hospital? Are they in treatment now? Do they have a safety plan? Are firearms and medications secured at home?</li>
+<li><strong>Connect (ESCORT/warm handoff).</strong> Offer an introduction to the Unit Chaplain and the RSW/LCSW the same day or within 24 hours. Make the call together with the Soldier when you can.</li>
+<li><strong>Notify the chain.</strong> PSG/PL → Commander/1SG. The command team submits the SIR with the approximate date, known details, and current status.</li>
+<li><strong>Protect privacy.</strong> Share only with those who must act. If a peer reported it, thank them and remind them to keep it private.</li>
+</ol>
+</section>
+<section id="follow-up-actions-2" class="level3">
+<h3>Follow-Up Actions</h3>
+<div class="tw"><table>
+<thead>
+<tr class="header">
+<th>When</th>
+<th>Action</th>
+<th>Owner</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-label="When">Within 24 hrs</td>
+<td data-label="Action">SIR submitted IAW PMR 190-45</td>
+<td data-label="Owner">Commander / Readiness NCO</td>
+</tr>
+<tr class="even">
+<td data-label="When">Within 72 hrs</td>
+<td data-label="Action">RSW/LCSW or BHO completes a risk assessment; current treatment confirmed or referral made</td>
+<td data-label="Owner">RSW / BHO</td>
+</tr>
+<tr class="odd">
+<td data-label="When">Within 72 hrs</td>
+<td data-label="Action">Chaplain pastoral contact offered (100% confidential)</td>
+<td data-label="Owner">Chaplain</td>
+</tr>
+<tr class="even">
+<td data-label="When">Within 7 days</td>
+<td data-label="Action">Referral to J9 for stressors behind the attempt (finances, employment, family, legal)</td>
+<td data-label="Owner">PSG</td>
+</tr>
+<tr class="odd">
+<td data-label="When">First 30–90 days</td>
+<td data-label="Action">Squad Leader check-ins at least weekly; twice weekly if the attempt was within the last 90 days</td>
+<td data-label="Owner">Squad Leader</td>
+</tr>
+<tr class="even">
+<td data-label="When">Each drill</td>
+<td data-label="Action">Private check-in; weapons access and duty limits reviewed with RSW/BHO input</td>
+<td data-label="Owner">PSG / PL</td>
+</tr>
+<tr class="odd">
+<td data-label="When">30 / 60 / 90 days</td>
+<td data-label="Action">Command team status review</td>
+<td data-label="Owner">Commander</td>
+</tr>
+</tbody>
+</table></div>
+</section>
+<section id="actions-by-echelon-2" class="level3">
+<h3>Actions by Echelon</h3>
+<div class="tw"><table>
+<thead>
+<tr class="header">
+<th>Echelon</th>
+<th>Immediate (first 24 hrs)</th>
+<th>Follow-Up</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-label="Echelon">Platoon (TL, SL, PSG, PL)</td>
+<td data-label="Immediate (first 24 hrs)">Same-day contact; assess current risk; protect privacy; notify the company</td>
+<td data-label="Follow-Up">Weekly check-ins (twice weekly if within 90 days of the attempt); maintain the tracker</td>
+</tr>
+<tr class="even">
+<td data-label="Echelon">Company (CDR, 1SG, Readiness NCO)</td>
+<td data-label="Immediate (first 24 hrs)">Submit SIR; confirm chaplain and RSW/LCSW contact within 24 hrs</td>
+<td data-label="Follow-Up">Confirm current treatment; review duty and weapons access with BHO; 30/60/90-day reviews</td>
+</tr>
+<tr class="odd">
+<td data-label="Echelon">Battalion (CDR, CSM, BN Chaplain, S1)</td>
+<td data-label="Immediate (first 24 hrs)">Receive SIR; confirm the company has the resources it needs</td>
+<td data-label="Follow-Up">Add to BN high-risk roster (need-to-know); review at each drill</td>
+</tr>
+<tr class="even">
+<td data-label="Echelon">Brigade (CDR, CSM, BDE Chaplain, BHO)</td>
+<td data-label="Immediate (first 24 hrs)">Receive SIR per CCIR; BHO available for consult</td>
+<td data-label="Follow-Up">Track the case; ensure the Soldier is not overlooked if they transfer units</td>
+</tr>
+<tr class="odd">
+<td data-label="Echelon">JFHQ / State Command (DPH, SPM, State Chaplain, J9)</td>
+<td data-label="Immediate (first 24 hrs)">DPH and SPM receive the report</td>
+<td data-label="Follow-Up">Confirm a care plan is in place; J9 support for stressors; include in state trend data</td>
+</tr>
+</tbody>
+</table></div>
+<p>A past attempt is the strongest single predictor of future suicide risk, even when the Soldier now appears well. Keep the Soldier on the leader watch list until the RSW/BHO and command team agree to step down.</p>
+</section>
+</section>
+<section id="battle-drill-4-death-by-suicide" class="level2">
+<h2>Battle Drill 4: Death by Suicide</h2>
+<p><strong>Condition:</strong> A Soldier is found dead or is reported dead, and suicide is suspected. This applies on drill, on orders, or off duty in the civilian community. It also applies when the unit learns of the death from family, law enforcement, the coroner, or social media.</p>
+<p><strong>Standard:</strong> 911 is called and the scene is left for law enforcement. The command team is notified and submits an SIR IAW PMR 190-45 within 24 hours. The family is notified only through official casualty channels. Survivors in the unit and the family receive immediate and ongoing care.</p>
+<div class="chap"><p><strong>Chaplain in the initial assessment:</strong> Call the Unit Chaplain immediately after 911 and the command team. Leaders may use the chaplain in two ways:</p>
+<ul>
+<li><strong>Support:</strong> The chaplain supports the leader on scene, accompanies the official family notification, and leads unit ministry, memorial, and family care.</li>
+<li><strong>Assessment:</strong> The chaplain makes the initial assessment of the Soldiers most affected (whoever found the Soldier, close friends, the squad, Soldiers with prior ideation or attempts) and tells the leader who needs RSW/BHO follow-up now.</li>
+</ul>
+<p>If the Unit Chaplain is unavailable, call the BN or BDE Chaplain, or the State Chaplain's office. Request additional chaplains early; one chaplain cannot cover the family, the scene, and the unit at once.</p></div>
+<section id="immediate-actions-soldier-or-leader-who-discovers-or-learns-of-the-death" class="level3">
+<h3>Immediate Actions (Soldier or Leader Who Discovers or Learns of the Death)</h3>
+<ol type="1">
+<li><strong>Call 911.</strong> If there is any doubt that the Soldier is dead, begin first aid and CPR until EMS takes over.</li>
+<li><strong>Leave the scene for law enforcement.</strong> Do not move the Soldier or disturb the area once death is clear. Keep others out. Do not photograph or post anything.</li>
+<li><strong>Notify the command team immediately.</strong> Commander, 1SG, and Readiness NCO by phone. The commander notifies the BN Commander right away.</li>
+<li><strong>Call the Unit Chaplain.</strong> Request the chaplain at the scene or at the armory, and for the family notification.</li>
+<li><strong>Care for the Soldier who found them.</strong> Never leave that Soldier alone. Remove them from the scene once law enforcement releases them. The chaplain and RSW/BHO see them that day.</li>
+<li><strong>Do not notify the family yourself.</strong> Family notification is made in person by the official notification team through the Casualty Assistance Center, with a chaplain. If civilian authorities have already told the family, the command team still makes official contact through casualty channels. Never notify by phone, text, or social media.</li>
+<li><strong>Control information.</strong> Say only "died" until the coroner or medical examiner rules on the cause. Do not share the method, speculate, or name the Soldier on social media or in group chats before the family is notified.</li>
+<li><strong>Gather the unit when ready.</strong> After family notification, the commander and chaplain inform the unit in person, in small groups when possible, with RSW/BHO present.</li>
+</ol>
+</section>
+<section id="follow-up-actions-postvention" class="level3">
+<h3>Follow-Up Actions (Postvention)</h3>
+<div class="tw"><table>
+<thead>
+<tr class="header">
+<th>When</th>
+<th>Action</th>
+<th>Owner</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-label="When">Within 24 hrs</td>
+<td data-label="Action">SIR submitted IAW PMR 190-45</td>
+<td data-label="Owner">Commander / Readiness NCO</td>
+</tr>
+<tr class="even">
+<td data-label="When">Within 24 hrs</td>
+<td data-label="Action">Official family notification through the Casualty Assistance Center; Casualty Assistance Officer assigned</td>
+<td data-label="Owner">Commander / CAC</td>
+</tr>
+<tr class="odd">
+<td data-label="When">Within 24 hrs</td>
+<td data-label="Action">Unit informed in person; chaplain and RSW/BHO present; crisis numbers given to every Soldier</td>
+<td data-label="Owner">Commander / Chaplain</td>
+</tr>
+<tr class="even">
+<td data-label="When">24–72 hrs</td>
+<td data-label="Action">Chaplain and RSW/BHO assess the most affected Soldiers; group debrief and individual care offered</td>
+<td data-label="Owner">Chaplain / RSW / BHO</td>
+</tr>
+<tr class="odd">
+<td data-label="When">24–72 hrs</td>
+<td data-label="Action">Leaders contact every Soldier in the platoon by phone or in person, including those not at drill</td>
+<td data-label="Owner">PSG / Squad Leaders</td>
+</tr>
+<tr class="even">
+<td data-label="When">First week</td>
+<td data-label="Action">Command reaches out to the family with condolences; family connected to Survivor Outreach Services and TAPS</td>
+<td data-label="Owner">Commander / Chaplain</td>
+</tr>
+<tr class="odd">
+<td data-label="When">First 2 weeks</td>
+<td data-label="Action">Unit memorial ceremony coordinated with the family's wishes; military funeral honors requested if the family wants them</td>
+<td data-label="Owner">Commander / Chaplain</td>
+</tr>
+<tr class="even">
+<td data-label="When">First 30 days</td>
+<td data-label="Action">Heightened watch on at-risk Soldiers (close friends, squad, prior ideation or attempts); check-ins at least weekly</td>
+<td data-label="Owner">PL / PSG</td>
+</tr>
+<tr class="odd">
+<td data-label="When">As required</td>
+<td data-label="Action">Line of Duty and other required investigations initiated per command and state guidance</td>
+<td data-label="Owner">Commander / S1</td>
+</tr>
+<tr class="even">
+<td data-label="When">30 / 60 / 90 days</td>
+<td data-label="Action">Unit check on how Soldiers are coping; leaders also checked on</td>
+<td data-label="Owner">Commander / Chaplain</td>
+</tr>
+<tr class="odd">
+<td data-label="When">Anniversary and holidays</td>
+<td data-label="Action">Chaplain and leaders reach out to the family and the closest Soldiers</td>
+<td data-label="Owner">Chaplain / Commander</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Safe messaging:</strong> Speak about the Soldier's life, not the method. Do not describe the death as brave, peaceful, or a solution. Say "died by suicide," not "committed suicide." Close every unit message with how to get help: Unit Chaplain, RSW/LCSW, 988 (press 1).</p>
+</section>
+<section id="actions-by-echelon-3" class="level3">
+<h3>Actions by Echelon</h3>
+<div class="tw"><table>
+<thead>
+<tr class="header">
+<th>Echelon</th>
+<th>Immediate (first 24 hrs)</th>
+<th>Follow-Up</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-label="Echelon">Platoon (TL, SL, PSG, PL)</td>
+<td data-label="Immediate (first 24 hrs)">911; leave the scene for law enforcement; notify the company; stay with the Soldier who found them; control information</td>
+<td data-label="Follow-Up">Contact every Soldier in the platoon; heightened watch on at-risk Soldiers; support battle buddies at the funeral and memorial</td>
+</tr>
+<tr class="even">
+<td data-label="Echelon">Company (CDR, 1SG, Readiness NCO)</td>
+<td data-label="Immediate (first 24 hrs)">Notify BN; submit SIR within 24 hrs; coordinate official family notification; inform the unit in person with chaplain and RSW/BHO</td>
+<td data-label="Follow-Up">Memorial ceremony; personal effects handled through casualty channels; postvention plan; 30/60/90-day checks</td>
+</tr>
+<tr class="odd">
+<td data-label="Echelon">Battalion (CDR, CSM, BN Chaplain, S1)</td>
+<td data-label="Immediate (first 24 hrs)">BN Commander informed immediately; BN Chaplain and additional UMTs sent to the company; S1 begins casualty reporting</td>
+<td data-label="Follow-Up">BN Commander or CSM condolence contact with the family; attend the memorial and funeral; ensure investigations are started; track postvention</td>
+</tr>
+<tr class="even">
+<td data-label="Echelon">Brigade (CDR, CSM, BDE Chaplain, BHO)</td>
+<td data-label="Immediate (first 24 hrs)">BDE Commander informed per CCIR; BDE Chaplain and BHO deploy to support the unit</td>
+<td data-label="Follow-Up">Behavioral health surge to the unit; watch for clusters across the brigade; support leaders who are grieving</td>
+</tr>
+<tr class="odd">
+<td data-label="Echelon">JFHQ / State Command (TAG/command group, DPH, SPM, State Chaplain, J1, J9, PAO)</td>
+<td data-label="Immediate (first 24 hrs)">Command group notified per CCIR; Casualty Assistance Center engaged; State Chaplain coordinates chaplain coverage; PAO prepares for media inquiries</td>
+<td data-label="Follow-Up">DPH-led postvention support; Survivor Outreach Services for the family; fatality review and lessons learned; state trend analysis and training</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Family support:</strong> The Casualty Assistance Officer is the family's main point of contact for benefits and arrangements. Connect the family to Survivor Outreach Services and to TAPS (Tragedy Assistance Program for Survivors, 24/7 at 800-959-8277). The chaplain remains the family's link to the unit.</p>
+</section>
+</section>
+<section id="resources-and-roles" class="level2">
+<h2>Resources and Roles</h2>
+<p>Each helping professional plays a different role. Leaders should know who to call, what each one does, and what each one can keep confidential.</p>
+<div class="tw"><table>
+<thead>
+<tr class="header">
+<th>Resource</th>
+<th>Role in These Drills</th>
+<th>Confidentiality</th>
+<th>Unit Contact (fill in)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-label="Resource">Unit Chaplain / Chaplain Assistant</td>
+<td data-label="Role in These Drills">Initial assessment (support the leader or conduct it), immediate presence, pastoral care, family support, witness and unit care after an attempt</td>
+<td data-label="Confidentiality">100% confidential (privileged communication, AR 165-1)</td>
+<td data-label="Unit Contact (fill in)"></td>
+</tr>
+<tr class="even">
+<td data-label="Resource">RSW / LCSW (Resilience/Social Worker)</td>
+<td data-label="Role in These Drills">Risk assessment, safety planning, crisis counseling, referral to civilian care, discharge coordination</td>
+<td data-label="Confidentiality">Limited; safety risks are shared with command</td>
+<td data-label="Unit Contact (fill in)"></td>
+</tr>
+<tr class="odd">
+<td data-label="Resource">BHO (Behavioral Health Officer)</td>
+<td data-label="Role in These Drills">Clinical assessment, fitness-for-duty and weapons-access recommendations, return-to-drill plan</td>
+<td data-label="Confidentiality">Limited; command receives duty-relevant information</td>
+<td data-label="Unit Contact (fill in)"></td>
+</tr>
+<tr class="even">
+<td data-label="Resource">Director of Psychological Health (DPH) / warm line</td>
+<td data-label="Role in These Drills">State-level clinical oversight, referrals, consultation for leaders</td>
+<td data-label="Confidentiality">Limited</td>
+<td data-label="Unit Contact (fill in)"></td>
+</tr>
+<tr class="odd">
+<td data-label="Resource">J9 Soldier and Family Readiness</td>
+<td data-label="Role in These Drills">Financial, employment, legal, housing, and family-program support for the stressors behind a crisis</td>
+<td data-label="Confidentiality">Program-dependent</td>
+<td data-label="Unit Contact (fill in)"></td>
+</tr>
+<tr class="even">
+<td data-label="Resource">Military and Family Life Counselor (MFLC)</td>
+<td data-label="Role in These Drills">Short-term non-medical counseling for Soldiers and families</td>
+<td data-label="Confidentiality">Confidential, except safety and duty-to-warn</td>
+<td data-label="Unit Contact (fill in)"></td>
+</tr>
+<tr class="odd">
+<td data-label="Resource">911 / nearest ER</td>
+<td data-label="Role in These Drills">Imminent danger, attempt in progress, medical emergency</td>
+<td data-label="Confidentiality">n/a</td>
+<td data-label="Unit Contact (fill in)">Nearest ER:</td>
+</tr>
+<tr class="even">
+<td data-label="Resource">988 Suicide and Crisis Lifeline</td>
+<td data-label="Role in These Drills">24/7 crisis line: call 988 and press 1 (Military/Veterans Crisis Line), or text 838255</td>
+<td data-label="Confidentiality">Confidential</td>
+<td data-label="Unit Contact (fill in)"></td>
+</tr>
+<tr class="odd">
+<td data-label="Resource">Military OneSource</td>
+<td data-label="Role in These Drills">24/7 non-medical counseling and referrals: 800-342-9647</td>
+<td data-label="Confidentiality">Confidential</td>
+<td data-label="Unit Contact (fill in)"></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Leader role by echelon:</strong></p>
+<div class="tw"><table>
+<thead>
+<tr class="header">
+<th>Echelon</th>
+<th>Leaders</th>
+<th>Responsibility</th>
+<th>Behavioral Health and Ministry Support</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-label="Echelon">Team / Squad</td>
+<td data-label="Leaders">TL, SL</td>
+<td data-label="Responsibility">Know your Soldiers' baseline. Execute ACE. Run inter-drill check-ins. First to notice change.</td>
+<td data-label="Behavioral Health and Ministry Support">Unit Chaplain; 988</td>
+</tr>
+<tr class="even">
+<td data-label="Echelon">Platoon</td>
+<td data-label="Leaders">PSG, PL</td>
+<td data-label="Responsibility">Own the platoon watch list and follow-up tracker. Ensure warm handoffs. Rehearse the drills. Fight stigma.</td>
+<td data-label="Behavioral Health and Ministry Support">Unit Chaplain; RSW/LCSW</td>
+</tr>
+<tr class="odd">
+<td data-label="Echelon">Company</td>
+<td data-label="Leaders">CDR, 1SG, Readiness NCO</td>
+<td data-label="Responsibility">Submit the SIR. Decide on duty and weapons access with BHO input. Lead 30/60/90-day reviews. Notify NOK.</td>
+<td data-label="Behavioral Health and Ministry Support">Unit Chaplain; RSW/LCSW; MFLC</td>
+</tr>
+<tr class="even">
+<td data-label="Echelon">Battalion</td>
+<td data-label="Leaders">CDR, CSM, XO, S1</td>
+<td data-label="Responsibility">Receive and forward SIRs. Maintain the BN high-risk roster. Resource companies. Ensure postvention after an attempt. Personal command contact for attempts.</td>
+<td data-label="Behavioral Health and Ministry Support">BN Chaplain and UMT; RSW</td>
+</tr>
+<tr class="odd">
+<td data-label="Echelon">Brigade</td>
+<td data-label="Leaders">CDR, CSM, BDE staff</td>
+<td data-label="Responsibility">Receive SIRs per CCIR. Track cases and trends across battalions. Allocate BHO and RSW coverage.</td>
+<td data-label="Behavioral Health and Ministry Support">BDE Chaplain; BDE BHO</td>
+</tr>
+<tr class="even">
+<td data-label="Echelon">JFHQ / State Command</td>
+<td data-label="Leaders">TAG and command group, Chief of Staff, J1, J9, DPH, SPM</td>
+<td data-label="Responsibility">Set CCIR and policy. Ensure case management and clinical oversight. Run state trend analysis and training. Direct postvention support.</td>
+<td data-label="Behavioral Health and Ministry Support">State Chaplain; DPH; SPM; J9 programs</td>
+</tr>
+</tbody>
+</table></div>
+<p>Post the unit contact column on the platoon's battle board and in each leader's phone before the next drill.</p>
+</section>
+<section id="reporting-and-leader-follow-up-checklist" class="level2">
+<h2>Reporting and Leader Follow-Up Checklist</h2>
+<p>Every ideation, attempt, or discovered prior attempt requires an SIR IAW PMR 190-45 from the company command team upon notification. The SIR and phone notifications move Platoon → Company → Battalion → Brigade → JFHQ per command CCIR. Each level confirms receipt and asks the level below what it needs.</p>
+<div class="tw"><table>
+<thead>
+<tr class="header">
+<th>Event</th>
+<th>SIR Required</th>
+<th>Must Include</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-label="Event">Suicidal ideation</td>
+<td data-label="SIR Required">Yes, upon notification</td>
+<td data-label="Must Include">Thoughts of ending life, with or without a plan; means; actions taken; current location and status</td>
+</tr>
+<tr class="even">
+<td data-label="Event">Suicide attempt</td>
+<td data-label="SIR Required">Yes, upon notification</td>
+<td data-label="Must Include">Time, location, method, first aid and EMS response, hospital, NOK status</td>
+</tr>
+<tr class="odd">
+<td data-label="Event">Prior attempt discovered</td>
+<td data-label="SIR Required">Yes, upon notification</td>
+<td data-label="Must Include">Approximate date, how discovered, current risk assessment, care in place</td>
+</tr>
+<tr class="even">
+<td data-label="Event">Death by suicide</td>
+<td data-label="SIR Required">Yes, within 24 hours</td>
+<td data-label="Must Include">Call 911 and notify the command team first; then SIR; execute Battle Drill 4</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Platoon Sergeant checklist (copy for each Soldier):</strong></p>
+<ul class="task-list">
+<li><label><input type="checkbox" />Soldier never left alone until warm handoff</label></li>
+<li><label><input type="checkbox" />Lethal means separated (duty weapon, personal firearms, ammunition, medications)</label></li>
+<li><label><input type="checkbox" />Command team notified; SIR submitted</label></li>
+<li><label><input type="checkbox" />Chaplain contacted</label></li>
+<li><label><input type="checkbox" />RSW/LCSW or BHO risk assessment and safety plan complete</label></li>
+<li><label><input type="checkbox" />J9 referral made for underlying stressors</label></li>
+<li><label><input type="checkbox" />Family or trusted contact briefed on risk, safety plan, and 988</label></li>
+<li><label><input type="checkbox" />Inter-drill check-in cadence set (days and leader assigned)</label></li>
+<li><label><input type="checkbox" />Return-to-drill plan set with RSW/BHO (duty limits, weapons access, battle buddy)</label></li>
+<li><label><input type="checkbox" />30-day review complete</label></li>
+<li><label><input type="checkbox" />60-day review complete</label></li>
+<li><label><input type="checkbox" />90-day review complete; monitoring continued or stepped down</label></li>
+</ul>
+<p><strong>Command team checklist (Company through JFHQ):</strong></p>
+<ul class="task-list">
+<li><label><input type="checkbox" />Company: SIR submitted and phone notification made to Battalion</label></li>
+<li><label><input type="checkbox" />Company: duty weapon access and duty limits decided with BHO input</label></li>
+<li><label><input type="checkbox" />Battalion: Soldier added to BN high-risk roster; company asked what it needs</label></li>
+<li><label><input type="checkbox" />Battalion: postvention offered to the company after any attempt</label></li>
+<li><label><input type="checkbox" />Brigade: SIR received per CCIR; BHO consult offered</label></li>
+<li><label><input type="checkbox" />Brigade: case tracked if the Soldier transfers units</label></li>
+<li><label><input type="checkbox" />JFHQ: DPH and SPM notified; case management confirmed</label></li>
+<li><label><input type="checkbox" />JFHQ: State Chaplain support offered to the unit ministry team</label></li>
+<li><label><input type="checkbox" />All echelons: 30/60/90-day reviews held at the right level; case closed only by agreement of the command team and RSW/BHO</label></li>
+</ul>
+<p>Keep this tracker in a secure, need-to-know location, not on a shared drive or in a group chat.</p>
+</section>
+
+</main>
+<footer>Need-to-know. Protect Soldier privacy. Checklists on this page are not saved. &nbsp;|&nbsp; PAARNG Chaplain Directorate</footer>
+</body>
+</html>
