@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ANG Suicide Prevention QRCs</title>
+<meta name="description" content="Suicide prevention Quick Reaction Checklists for Air National Guard leaders, Wing through Section: ideation, attempts, prior attempts discovered, and death by suicide.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#00308F;--navy:#0A1F44;--blue2:#1F4FA8;--sky:#E9F0FB;--sky2:#D7E3F6;--silver:#A9B4C6;--ink:#14213D;--muted:#4A5872;--line:#C9D5EA;--white:#fff;--red:#B3261E}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:#F4F7FC;color:var(--ink);font:16px/1.55 "Source Sans 3",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+.hero{background:linear-gradient(180deg,var(--navy) 0%,var(--blue) 100%);color:#fff;text-align:center;padding:28px 16px 24px;border-bottom:4px solid #fff;box-shadow:inset 0 -10px 0 var(--blue2)}
+.emblem{width:min(150px,38vw);height:auto;display:block;margin:0 auto 12px;filter:drop-shadow(0 6px 14px rgba(0,0,0,.35))}
+.hero h1{margin:0;font-family:"Barlow Condensed","Arial Narrow",Arial,sans-serif;font-weight:700;letter-spacing:.04em;text-transform:uppercase;font-size:clamp(26px,5.6vw,44px);line-height:1.05}
+.hero h1 span{display:block;font-weight:600;font-size:.62em;letter-spacing:.12em;color:#D7E3F6;margin-top:4px}
+.hero p{margin:10px 0 0;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px;color:#fff;opacity:.9}
+.bars{position:sticky;top:0;z-index:10;box-shadow:0 3px 10px rgba(10,31,68,.25)}
+.crisis{background:var(--red);color:#fff;padding:9px 16px;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:center;font-weight:700;font-size:15px}
+.crisis .lbl{text-transform:uppercase;letter-spacing:.08em;font-size:13px}
+.crisis a{color:#fff;background:rgba(255,255,255,.14);border:1px solid #fff;border-radius:999px;padding:6px 14px;text-decoration:none;white-space:nowrap}
+.crisis a:hover{background:#fff;color:var(--red)}
+nav{background:#fff;border-bottom:3px solid var(--blue)}
+nav .in,main{max-width:980px;margin:0 auto}
+nav .in{display:flex;gap:4px;overflow-x:auto;padding:6px 12px;scrollbar-width:none}
+nav .in::-webkit-scrollbar{display:none}
+nav a{color:var(--blue);text-decoration:none;font-family:"Barlow Condensed","Arial Narrow",Arial,sans-serif;font-weight:700;letter-spacing:.03em;font-size:15px;padding:6px 10px;border-radius:4px;white-space:nowrap;text-transform:uppercase}
+nav a:hover,nav a:focus{background:var(--blue);color:#fff}
+main{padding:24px 16px 48px}
+section.level2{background:#fff;border:1px solid var(--line);border-radius:10px;padding:0 22px 20px;margin:0 0 24px;scroll-margin-top:110px;box-shadow:0 6px 18px rgba(10,31,68,.08);overflow:hidden}
+h2{margin:0 -22px 16px;padding:13px 22px 11px;background:var(--blue);color:#fff;font-family:"Barlow Condensed","Arial Narrow",Arial,sans-serif;font-weight:700;letter-spacing:.05em;font-size:clamp(21px,4vw,28px);line-height:1.15;text-transform:uppercase;border-bottom:4px solid var(--navy)}
+section[id^="qrc"] h2{background:var(--navy);border-bottom-color:var(--blue2)}
+h3{color:var(--blue);font-size:18px;margin:24px 0 8px;padding-left:10px;border-left:5px solid var(--blue);text-transform:uppercase;letter-spacing:.02em}
+p{margin:0 0 12px}
+strong{color:var(--navy)}
+ul,ol{padding-left:22px;margin:0 0 14px}
+li{margin:4px 0}
+li::marker{color:var(--blue);font-weight:700}
+.tw{overflow-x:auto;margin:0 0 16px;border:1px solid var(--line);border-radius:6px;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:14.5px}
+th{background:var(--blue);color:#fff;text-align:left;padding:9px 10px;font-weight:700;text-transform:uppercase;font-size:13px;letter-spacing:.04em}
+td{padding:9px 10px;border-top:1px solid var(--line);vertical-align:top}
+tr:nth-child(even) td{background:var(--sky)}
+td:first-child{font-weight:700;color:var(--navy)}
+.chap{border-left:6px solid var(--blue);background:var(--sky);border-radius:6px;padding:14px 16px 4px;margin:0 0 18px}
+.chap > p:first-child strong{color:var(--blue)}
+ul.task-list{list-style:none;padding-left:4px}
+input[type=checkbox]{width:20px;height:20px;accent-color:var(--blue);vertical-align:-4px;margin-right:8px}
+main a[href^="tel:"],main a[href^="sms:"]{color:var(--red);font-weight:700}
+footer{background:var(--navy);border-top:4px solid var(--blue2);color:#fff;text-align:center;padding:22px 16px 30px;font-size:13.5px}
+footer .asof{font-family:"Barlow Condensed","Arial Narrow",Arial,sans-serif;font-weight:700;letter-spacing:.08em;font-size:17px;text-transform:uppercase;margin-bottom:6px}
+footer p{margin:4px 0;opacity:.85}
+@media (max-width:600px){
+ body{font-size:15.5px}
+ .hero{padding:18px 12px 18px}
+ .crisis .lbl{display:none}.crisis{flex-wrap:nowrap;gap:6px;padding:8px}.crisis a{padding:6px 10px;font-size:13px}
+ nav .in{padding:4px 8px}nav a{font-size:14px;padding:6px 9px}
+ section.level2{padding:0 14px 16px;border-radius:8px;scroll-margin-top:96px}
+ h2{margin:0 -14px 14px;padding:12px 14px 10px}
+ .tw{border:none;overflow:visible}
+ table{min-width:0}
+ thead{display:none}
+ table,tbody,tr,td{display:block;width:100%}
+ tr{border:1px solid var(--line);border-radius:6px;margin:0 0 10px;overflow:hidden;background:#fff}
+ tr:nth-child(even) td{background:transparent}
+ td{border-top:1px solid var(--line);padding:8px 12px}
+ td:first-child{border-top:none;background:var(--blue)!important;color:#fff}
+ td:not(:first-child)::before{content:attr(data-label);display:block;font-size:11.5px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--blue);margin-bottom:2px}
+ td:empty{display:none}
+}
+@media print{.bars{position:static;box-shadow:none}nav{display:none}body{background:#fff}section.level2{box-shadow:none;page-break-before:always}section.level2:first-of-type{page-break-before:auto}table{min-width:0}.tw{overflow:visible}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<header class="hero">
+<svg class="emblem" viewBox="0 0 200 200" role="img" aria-label="Emblem: white star in a blue roundel">
+<circle cx="100" cy="100" r="96" fill="#ffffff"/>
+<circle cx="100" cy="100" r="88" fill="#00308F"/>
+<circle cx="100" cy="100" r="80" fill="none" stroke="#ffffff" stroke-width="2"/>
+<circle cx="100" cy="100" r="74" fill="none" stroke="#8fa9d6" stroke-width="1" stroke-dasharray="2 4"/>
+<rect x="22" y="94" width="156" height="12" fill="#ffffff"/>
+<rect x="22" y="97" width="156" height="6" fill="#00308F"/>
+<path d="M100 38 L114.7 79.8 L159 80.6 L123.8 107.4 L136.4 149.9 L100 124.6 L63.6 149.9 L76.2 107.4 L41 80.6 L85.3 79.8 Z" fill="#ffffff" stroke="#00308F" stroke-width="3" stroke-linejoin="round"/>
+</svg>
+<h1>Suicide Prevention<span>Quick Reaction Checklists</span></h1>
+<p>Wing Through Section &nbsp;|&nbsp; Pennsylvania Air National Guard</p>
+</header>
+<div class="bars">
+<div class="crisis" role="region" aria-label="Crisis contacts">
+<span class="lbl">In crisis now:</span>
+<a href="tel:911">Call 911</a>
+<a href="tel:988">Call 988, press 1</a>
+<a href="sms:838255">Text 838255</a>
+</div>
+<nav aria-label="Sections"><div class="in"><a href="#purpose-and-use">Purpose</a><a href="#qrc-1-suicidal-ideation">QRC 1: Ideation</a><a href="#qrc-2-suicide-attempt-in-progress-or-just-occurred">QRC 2: Attempt</a><a href="#qrc-3-prior-attempt-discovered-after-the-fact">QRC 3: Prior Attempt</a><a href="#qrc-4-death-by-suicide">QRC 4: Death</a><a href="#resources-and-roles">Resources</a><a href="#reporting-and-leader-follow-up-checklist">Reporting</a></div></nav>
+</div>
+<main><section id="purpose-and-use" class="level2">
+<h2>Purpose and Use</h2>
+<p>These four Quick Reaction Checklists (QRCs) give Air National Guard leaders at every level, from Wingman and Supervisor through Flight, Squadron, Group, and Wing command, a rehearsed, step-by-step response to suicidal behavior, built on Ask, Care, Escort (ACE) and the Air Force suicide prevention program (DAFI 90-5001).</p>
+<div class="tw"><table>
+<thead>
+<tr class="header">
+<th>QRC</th>
+<th>Trigger</th>
+<th>First Priority</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-label="QRC">QRC 1 — Suicidal Ideation</td>
+<td data-label="Trigger">Airman states, writes, texts, or posts thoughts of suicide, or a Wingman reports it</td>
+<td data-label="First Priority">Stay with the Airman; ACE</td>
+</tr>
+<tr class="even">
+<td data-label="QRC">QRC 2 — Attempt in Progress / Just Occurred</td>
+<td data-label="Trigger">Airman has harmed self, is actively attempting, or has means in hand</td>
+<td data-label="First Priority">Life safety: 911 and first aid</td>
+</tr>
+<tr class="odd">
+<td data-label="QRC">QRC 3 — Prior Attempt Discovered</td>
+<td data-label="Trigger">Leader learns of an attempt that happened days, weeks, or months ago</td>
+<td data-label="First Priority">Assess current safety; report</td>
+</tr>
+<tr class="even">
+<td data-label="QRC">QRC 4 — Death by Suicide</td>
+<td data-label="Trigger">Airman is found or reported dead and suicide is suspected</td>
+<td data-label="First Priority">911; protect the scene; official family notification; care for survivors</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Who executes:</strong> The first Wingman or leader on scene executes immediate actions. The Supervisor and Flight own the Airman-level follow-up. The Squadron Commander and First Sergeant own reporting and duty-status decisions. Group and Wing resource the response, track it, and care for the unit. Each QRC has an Actions by Echelon table showing what every level does.</p>
+<p><strong>Principles that apply to every QRC:</strong></p>
+<ul>
+<li><strong>Never leave the Airman alone.</strong> Physical or phone contact until a warm handoff to a competent authority.</li>
+<li><strong>Ask directly.</strong> Use the word "suicide." Asking does not plant the idea.</li>
+<li><strong>Use the Wing Chaplain Corps from the first minute.</strong> Any Airman or leader at any level may call a chaplain to support the initial assessment or to conduct it. Do not wait for the report or the commander.</li>
+<li><strong>Separate from lethal means.</strong> Personal firearms, ammunition, medications, sharp objects, vehicle keys. Remove arming duties and weapons access through the chain.</li>
+<li><strong>Need-to-know privacy.</strong> Inform only the chain of command and helping professionals. Do not discuss in formation, group chats, or with peers.</li>
+<li><strong>No stigma, no punishment.</strong> Seeking help is a sign of strength and is not, by itself, adverse to a career.</li>
+<li><strong>Guard reality.</strong> Traditional Guardsmen go home after the UTA. No at-risk Airman is released to an empty home or allowed to drive alone.</li>
+<li><strong>Exercise.</strong> Run these QRCs at least quarterly during a UTA or Wingman Day. Include the Religious Support Team (RST) and the Director of Psychological Health (DPH) in the exercise.</li>
+</ul>
+</section>
+<section id="qrc-1-suicidal-ideation" class="level2">
+<h2>QRC 1: Suicidal Ideation</h2>
+<p><strong>Condition:</strong> An Airman expresses thoughts of suicide in person, by phone, text, or social media, or a Wingman, family member, or civilian employer reports concern. Warning signs include talk of being a burden, giving away possessions, saying goodbye, sudden calm after distress, or increased alcohol use.</p>
+<p><strong>Standard:</strong> The Airman is never left alone, is separated from lethal means, and is handed off to a chaplain, the DPH, or emergency services. The Squadron Commander reports through the chain IAW Wing and state reporting requirements.</p>
+<div class="chap"><p><strong>Chaplain in the initial assessment:</strong> Call the Wing Chaplain Corps as soon as you learn of the concern, at the same time you notify the chain. Leaders may use the chaplain in two ways:</p>
+<ul>
+<li><strong>Support:</strong> The chaplain stands with you, or joins the call, while you ASK and assess.</li>
+<li><strong>Assessment:</strong> The chaplain conducts the initial ASK and risk assessment for you. Use this when you are unsure how to ask, the Airman is more open with the chaplain, or the Airman fears career consequences.</li>
+</ul>
+<p>In 1A, bring the chaplain to the Airman. In 1B, conference the chaplain into the call. The chaplain's privileged communication often helps the Airman speak openly; the chaplain then helps connect the Airman to the DPH or emergency care. The leader still owns notification and reporting based on what the leader knows. If no Wing Chaplain is available, call the on-call chaplain through the Wing Command Post or the State Chaplain's office at JFHQ.</p></div>
+<section id="immediate-actions-choose-the-track" class="level3">
+<h3>Immediate Actions: Choose the Track</h3>
+<p>Use <strong>1A</strong> when the Airman is physically with you. Use <strong>1B</strong> when the Airman is anywhere else: on the phone, by text or social media, or reported by a family member, Wingman, or employer. The ASK questions are the same. How you keep contact, separate means, and hand off is different.</p>
+<div class="tw"><table>
+<thead>
+<tr class="header">
+<th>Factor</th>
+<th>1A: Airman Present</th>
+<th>1B: Airman Not Present</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-label="Factor">Where</td>
+<td data-label="1A: Airman Present">UTA, annual training, on orders, at the base, unit event</td>
+<td data-label="1B: Airman Not Present">Home, civilian job, traveling, location unknown</td>
+</tr>
+<tr class="even">
+<td data-label="Factor">Contact</td>
+<td data-label="1A: Airman Present">Eyes on, never alone</td>
+<td data-label="1B: Airman Not Present">Live voice on the phone, never hang up first</td>
+</tr>
+<tr class="odd">
+<td data-label="Factor">Lethal means</td>
+<td data-label="1A: Airman Present">Leader removes them if safe; arming duties pulled</td>
+<td data-label="1B: Airman Not Present">Airman or person on scene moves them away; police if a weapon is in hand</td>
+</tr>
+<tr class="even">
+<td data-label="Factor">Emergency</td>
+<td data-label="1A: Airman Present">Escort to ER or call 911 to your location</td>
+<td data-label="1B: Airman Not Present">911 welfare check to the Airman's location</td>
+</tr>
+<tr class="odd">
+<td data-label="Factor">Handoff</td>
+<td data-label="1A: Airman Present">Chaplain or DPH in person</td>
+<td data-label="1B: Airman Not Present">Chaplain, 988, or the DPH conferenced in; trusted person physically with the Airman</td>
+</tr>
+</tbody>
+</table></div>
+</section>
+<section id="1a-airman-is-present" class="level3">
+<h3>1A: Airman Is Present</h3>
+<ol type="1">
+<li><strong>ASK directly and privately.</strong> Move to a quiet space away from the work center. Ask:
+<ul>
+<li>"Are you thinking about killing yourself?"</li>
+<li>"Do you have a plan?"</li>
+<li>"Do you have access to a weapon, pills, or other means right now?"</li>
+<li>Never ask "You're not thinking of doing something stupid, are you?"</li>
+</ul></li>
+<li><strong>CARE and reduce risk.</strong> Calmly remove firearms, ammunition, knives, medications, and keys if safe to do so. Listen without judging, lecturing, or debating. Say: "I hear you. You are not alone, and we will get through this together."</li>
+<li><strong>Assess urgency.</strong>
+<ul>
+<li>Plan, means, or intent now → <strong>imminent risk:</strong> call 911 or escort directly to the nearest ER.</li>
+<li>Thoughts without plan or intent → <strong>elevated risk:</strong> continue to Step 4.</li>
+</ul></li>
+<li><strong>ESCORT with constant contact.</strong> No unescorted trips to the POV, restroom, locker, or lodging. Assign a Wingman if you must step away.</li>
+<li><strong>Warm handoff in person.</strong> Walk the Airman to the chaplain and/or the DPH. Stay until they take over.</li>
+<li><strong>Notify the chain.</strong> Supervisor → Flight Chief/Flight Commander → First Sergeant and Squadron Commander immediately. The Squadron Commander notifies the Group Commander and reports through the chain.</li>
+<li><strong>Release only by warm handoff.</strong> If the Airman is not admitted, do not release to an empty home or let them drive alone. Brief the spouse, parent, or trusted contact on the risk, the safety plan, and crisis numbers. Confirm firearms and medications are locked or held by a trusted person.</li>
+</ol>
+</section>
+<section id="1b-airman-is-not-present" class="level3">
+<h3>1B: Airman Is Not Present</h3>
+<ol type="1">
+<li><strong>Make live voice contact now.</strong> Call immediately. Do not answer only by text or comment. If the warning came by text or post, screenshot it for the report and do not share it.</li>
+<li><strong>Locate the Airman.</strong> Ask: "Where are you right now?" and "Who is with you?" Get the full address. If the Airman will not say, the First Sergeant pulls the home address and emergency contacts from the Airman's records (vRED).</li>
+<li><strong>ASK directly.</strong> Same three questions as 1A: thoughts, plan, means.</li>
+<li><strong>Keep them on the line.</strong> Never hang up first. A second leader or a second phone makes the other calls at the same time.</li>
+<li><strong>Assess urgency.</strong>
+<ul>
+<li>Plan, means, or intent, <strong>or</strong> you lose contact or cannot reach them → <strong>imminent risk:</strong> call 911 and ask for a welfare check at the Airman's location. If they are in another county or state, ask dispatch to transfer you. Tell dispatch it is a suicide risk and whether firearms are present.</li>
+<li>Thoughts without plan or intent → <strong>elevated risk:</strong> continue to Step 6.</li>
+</ul></li>
+<li><strong>Separate from means at a distance.</strong> Ask the Airman to put the weapon, ammunition, or pills in another room, a locked safe, or a car trunk, or to hand them to someone with them. Ask the trusted person on scene to secure them. Never ask anyone to take a weapon from a person in crisis; that is for law enforcement.</li>
+<li><strong>Get someone to them.</strong> Ask the spouse, parent, or emergency contact to go to or stay with the Airman, only if it is safe. A nearby Wingman or leader may go, but never alone and never when a weapon is in hand.</li>
+<li><strong>Warm handoff by phone.</strong> Conference in the chaplain, 988 (press 1), or the DPH while you stay on. Stay on until the Airman is talking with the crisis counselor, police or EMS arrive, or a briefed trusted person is physically with them.</li>
+<li><strong>Notify the chain.</strong> Supervisor → Flight → First Sergeant and Squadron Commander immediately. Include the Airman's location and who is with them.</li>
+<li><strong>Close the loop the same day.</strong> Call the Airman back within a few hours and again the next day. The chaplain and DPH reach out within 24 hours. Set up an in-person visit by the First Sergeant or Supervisor and the chaplain when feasible.</li>
+</ol>
+<p><strong>Report from a third party and you cannot reach the Airman:</strong> keep calling and texting, call the emergency contact, request a 911 welfare check at the last known address, and notify the First Sergeant and Squadron Commander. Do not wait for the Airman to call back.</p>
+</section>
+<section id="follow-up-actions" class="level3">
+<h3>Follow-Up Actions</h3>
+<div class="tw"><table>
+<thead>
+<tr class="header">
+<th>When</th>
+<th>Action</th>
+<th>Owner</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-label="When">Within 24 hrs</td>
+<td data-label="Action">Report submitted through the chain (Wing Command Post and JFHQ per state requirements) with known details</td>
+<td data-label="Owner">Squadron Commander / First Sergeant</td>
+</tr>
+<tr class="even">
+<td data-label="When">Within 24 hrs</td>
+<td data-label="Action">DPH completes risk assessment and safety plan; referral to civilian care as needed</td>
+<td data-label="Owner">DPH</td>
+</tr>
+<tr class="odd">
+<td data-label="When">Within 72 hrs</td>
+<td data-label="Action">Supervisor contacts the Airman and the support person; confirms appointment attended and means still secured</td>
+<td data-label="Owner">Supervisor</td>
+</tr>
+<tr class="even">
+<td data-label="When">First 30 days</td>
+<td data-label="Action">Check-ins at least twice weekly (e.g., Tue/Thu call or text) using the three baseline questions</td>
+<td data-label="Owner">Supervisor / First Sergeant</td>
+</tr>
+<tr class="odd">
+<td data-label="When">First 30 days</td>
+<td data-label="Action">Chaplain pastoral follow-up; Airman offered ongoing counseling</td>
+<td data-label="Owner">Chaplain</td>
+</tr>
+<tr class="even">
+<td data-label="When">Each UTA</td>
+<td data-label="Action">Private check-in on arrival; arming, flying, and duty status reviewed with DPH and medical input</td>
+<td data-label="Owner">Flight Chief / First Sergeant</td>
+</tr>
+<tr class="odd">
+<td data-label="When">30 / 60 / 90 days</td>
+<td data-label="Action">Status review with the Squadron Commander, First Sergeant, and DPH; decide to continue or step down monitoring</td>
+<td data-label="Owner">Squadron Commander</td>
+</tr>
+</tbody>
+</table></div>
+</section>
+<section id="actions-by-echelon" class="level3">
+<h3>Actions by Echelon</h3>
+<div class="tw"><table>
+<thead>
+<tr class="header">
+<th>Echelon</th>
+<th>Immediate (first 24 hrs)</th>
+<th>Follow-Up</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-label="Echelon">Section / Flight (Wingman, Supervisor, Flight Chief, Flight Commander)</td>
+<td data-label="Immediate (first 24 hrs)">Execute ACE; warm handoff; notify the First Sergeant and Squadron Commander within minutes</td>
+<td data-label="Follow-Up">Own inter-UTA check-ins and the Airman tracker; report changes to the First Sergeant</td>
+</tr>
+<tr class="even">
+<td data-label="Echelon">Squadron (Commander, First Sergeant, Superintendent)</td>
+<td data-label="Immediate (first 24 hrs)">Report through the chain; confirm chaplain and DPH engaged; pull arming duties and weapons access</td>
+<td data-label="Follow-Up">Assign the check-in leader; run 30/60/90-day reviews; approve return-to-duty plan with DPH and medical input</td>
+</tr>
+<tr class="odd">
+<td data-label="Echelon">Group (Group Commander, Group Superintendent)</td>
+<td data-label="Immediate (first 24 hrs)">Squadron Commander notifies the Group Commander; Group Commander calls the Squadron Commander to offer support</td>
+<td data-label="Follow-Up">Track high-risk cases across the group (need-to-know); confirm DPH and chaplain coverage reaches the squadron</td>
+</tr>
+<tr class="even">
+<td data-label="Echelon">Wing (Wing Commander, Vice Commander, Command Chief, Wing Chaplain, DPH, VPI, A&amp;FRPM, Command Post)</td>
+<td data-label="Immediate (first 24 hrs)">Command Post notification per Wing reporting requirements; Wing Commander informed; DPH and Wing Chaplain engaged; JFHQ notified per state policy</td>
+<td data-label="Follow-Up">DPH case management and civilian care referral; A&amp;FRPM supports stressors; VPI tracks trends for the Community Action Board</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Three baseline check-in questions:</strong></p>
+<ol type="1">
+<li>"How are your stress levels and your civilian work and home life right now?"</li>
+<li>"Are you staying connected with your Wingman or support team?"</li>
+<li>"Is there anything leadership or the unit can help you navigate this week?"</li>
+</ol>
+<p>Address underlying stressors through the right resource: finances, employment, relationships, legal, or housing (see Resources).</p>
+</section>
+</section>
+<section id="qrc-2-suicide-attempt-in-progress-or-just-occurred" class="level2">
+<h2>QRC 2: Suicide Attempt in Progress or Just Occurred</h2>
+<p><strong>Condition:</strong> An Airman is actively attempting suicide, has just harmed themselves, or is holding lethal means with stated intent. This applies during a UTA, annual training, on orders, or between UTAs by phone.</p>
+<p><strong>Standard:</strong> Life safety is secured, emergency medical care is reached, the scene is made safe, and the Squadron Commander reports through the chain IAW Wing and state requirements.</p>
+<div class="chap"><p><strong>Chaplain in the initial assessment:</strong> Life safety comes first; the chaplain never replaces 911 or first aid. Once 911 is called, any leader calls the Wing Chaplain Corps directly. Leaders may use the chaplain in two ways:</p>
+<ul>
+<li><strong>Support:</strong> The chaplain stays with the Airman until EMS takes over, rides along or meets the Airman at the ER, and supports the leader on scene.</li>
+<li><strong>Assessment:</strong> The chaplain makes the initial assessment of witnesses, close Wingmen, and the family, and tells the leader who needs DPH follow-up.</li>
+</ul>
+<p>If no Wing Chaplain is available, call the on-call chaplain through the Wing Command Post or the State Chaplain's office at JFHQ.</p></div>
+<section id="immediate-actions-first-airman-or-leader-on-scene" class="level3">
+<h3>Immediate Actions (First Airman or Leader on Scene)</h3>
+<ol type="1">
+<li><strong>Call 911 now.</strong> Give the location, the method if known, and whether a weapon is present. On base, also notify Security Forces and the Command Post. Direct a second Airman to meet EMS and guide them in.</li>
+<li><strong>Render first aid</strong> if trained and safe: bleeding control, tourniquet, CPR, recovery position. For overdose, collect the pill bottles or substance for EMS.</li>
+<li><strong>Secure the scene.</strong> If a weapon is present and the Airman will not release it, do not physically struggle. Keep distance, keep talking, and wait for Security Forces or law enforcement. Remove any remaining hazards once safe.</li>
+<li><strong>Stay with the Airman (ACE).</strong> Talk calmly. Do not leave them alone, even after EMS arrives. A leader or Wingman rides along or follows to the ER.</li>
+<li><strong>Remote or by phone:</strong> Keep the Airman on the line. Use a second phone to call 911 with their address. Call their emergency contact to go to the location only if it is safe.</li>
+<li><strong>Notify the chain immediately.</strong> First Sergeant and Squadron Commander. Any leader may call the Wing Chaplain Corps directly; do not wait for the commander. The Squadron Commander notifies the DPH, the Group Commander, and the Command Post.</li>
+<li><strong>Protect the other Airmen.</strong> Clear witnesses from the area. Assign a leader to stay with them. The chaplain and DPH provide immediate support.</li>
+<li><strong>Preserve information.</strong> Note the time, location, method, actions taken, and witnesses for the report. Do not post, photograph, or share details.</li>
+</ol>
+</section>
+<section id="follow-up-actions-1" class="level3">
+<h3>Follow-Up Actions</h3>
+<div class="tw"><table>
+<thead>
+<tr class="header">
+<th>When</th>
+<th>Action</th>
+<th>Owner</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-label="When">Immediately</td>
+<td data-label="Action">Report through the Command Post and the chain; JFHQ notified per state policy</td>
+<td data-label="Owner">Squadron Commander / First Sergeant</td>
+</tr>
+<tr class="even">
+<td data-label="When">Same day</td>
+<td data-label="Action">Emergency contact informed (if not already present), with the Airman's consent where possible</td>
+<td data-label="Owner">Squadron Commander / First Sergeant</td>
+</tr>
+<tr class="odd">
+<td data-label="When">Same day</td>
+<td data-label="Action">Chaplain visits the Airman at the hospital and supports the family</td>
+<td data-label="Owner">Chaplain</td>
+</tr>
+<tr class="even">
+<td data-label="When">24–48 hrs</td>
+<td data-label="Action">Witnesses and close Wingmen offered a group or individual debrief with the chaplain and DPH; screen for distress</td>
+<td data-label="Owner">First Sergeant / Chaplain / DPH</td>
+</tr>
+<tr class="odd">
+<td data-label="When">Before discharge</td>
+<td data-label="Action">Leader and DPH coordinate with hospital discharge planning; warm handoff to family; lethal means secured at home</td>
+<td data-label="Owner">First Sergeant / DPH</td>
+</tr>
+<tr class="even">
+<td data-label="When">Within 72 hrs of discharge</td>
+<td data-label="Action">First leader contact; ongoing outpatient care confirmed; A&amp;FRPM referral for stressors</td>
+<td data-label="Owner">Supervisor / DPH</td>
+</tr>
+<tr class="odd">
+<td data-label="When">First 90 days</td>
+<td data-label="Action">High-risk window. Check-ins at least twice weekly; contact on every missed appointment</td>
+<td data-label="Owner">Supervisor</td>
+</tr>
+<tr class="even">
+<td data-label="When">Return to UTA</td>
+<td data-label="Action">Reintegration plan with the DPH and medical: duty limits, arming and flying status, a designated Wingman, a private return (no announcement)</td>
+<td data-label="Owner">Squadron Commander / First Sergeant</td>
+</tr>
+<tr class="odd">
+<td data-label="When">30 / 60 / 90 days</td>
+<td data-label="Action">Command status review with DPH and chaplain</td>
+<td data-label="Owner">Squadron Commander</td>
+</tr>
+</tbody>
+</table></div>
+</section>
+<section id="actions-by-echelon-1" class="level3">
+<h3>Actions by Echelon</h3>
+<div class="tw"><table>
+<thead>
+<tr class="header">
+<th>Echelon</th>
+<th>Immediate (first 24 hrs)</th>
+<th>Follow-Up</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-label="Echelon">Section / Flight (Wingman, Supervisor, Flight Chief, Flight Commander)</td>
+<td data-label="Immediate (first 24 hrs)">911, first aid, secure the scene; stay with the Airman; care for witnesses; notify the First Sergeant and Squadron Commander immediately</td>
+<td data-label="Follow-Up">Own check-ins for 90 days; contact on every missed appointment; designated Wingman at the UTA</td>
+</tr>
+<tr class="even">
+<td data-label="Echelon">Squadron (Commander, First Sergeant, Superintendent)</td>
+<td data-label="Immediate (first 24 hrs)">Report through the Command Post and chain; notify the emergency contact; send chaplain and DPH to the hospital and to witnesses</td>
+<td data-label="Follow-Up">Discharge coordination; reintegration plan; arming, flying, and duty status set with medical; 30/60/90-day reviews</td>
+</tr>
+<tr class="odd">
+<td data-label="Echelon">Group (Group Commander, Group Superintendent)</td>
+<td data-label="Immediate (first 24 hrs)">Group Commander informed immediately; calls the Squadron Commander and offers support</td>
+<td data-label="Follow-Up">Personal contact with the Airman and family when appropriate; ensure postvention for the squadron; track at each UTA</td>
+</tr>
+<tr class="even">
+<td data-label="Echelon">Wing (Wing Commander, Vice Commander, Command Chief, Wing Chaplain, DPH, VPI, A&amp;FRPM, Command Post)</td>
+<td data-label="Immediate (first 24 hrs)">Wing Commander informed per Wing reporting requirements; JFHQ notified per state policy; DPH coordinates the clinical response; Wing Chaplain sends additional chaplains if needed</td>
+<td data-label="Follow-Up">DPH-led postvention for the unit if requested; case management through recovery; Public Affairs handles any media inquiry; lessons learned into Wing training</td>
+</tr>
+</tbody>
+</table></div>
+<p>Postvention for the unit: watch for copycat risk among close friends, the flight, and Airmen with prior attempts. Re-brief the 988 Lifeline and ACE at the next UTA, without naming the Airman.</p>
+</section>
+</section>
+<section id="qrc-3-prior-attempt-discovered-after-the-fact" class="level2">
+<h2>QRC 3: Prior Attempt Discovered After the Fact</h2>
+<p><strong>Condition:</strong> A leader learns that an Airman attempted suicide at some point in the past (days, weeks, or months). Sources include the Airman, family, a Wingman, a civilian employer, medical records, or social media. The Airman may now appear stable.</p>
+<p><strong>Standard:</strong> Current risk is assessed the same day, the Airman is connected to care, the attempt is reported through the chain, and the Airman is treated with dignity, not suspicion.</p>
+<div class="chap"><p><strong>Chaplain in the initial assessment:</strong> A discovered prior attempt is often the hardest conversation for a leader to start, and the Airman may fear career consequences. Call the Wing Chaplain Corps before or at the same-day contact. Leaders may use the chaplain in two ways:</p>
+<ul>
+<li><strong>Support:</strong> The chaplain joins the leader for the same-day conversation.</li>
+<li><strong>Assessment:</strong> The chaplain makes the first contact and conducts the initial assessment of current risk, then helps connect the Airman to the DPH.</li>
+</ul>
+<p>The leader still owns notification and reporting based on what the leader knows. If no Wing Chaplain is available, call the on-call chaplain through the Wing Command Post or the State Chaplain's office at JFHQ.</p></div>
+<section id="immediate-actions-leader-who-learns-of-the-attempt" class="level3">
+<h3>Immediate Actions (Leader Who Learns of the Attempt)</h3>
+<ol type="1">
+<li><strong>Make contact the same day.</strong> In person if possible, otherwise by phone. Do not wait for the next UTA.</li>
+<li><strong>Assess current safety (ASK).</strong> "I learned you went through something serious. I care about you. Are you having thoughts of suicide now? Do you have a plan or access to means?"
+<ul>
+<li>Current thoughts, plan, or means → execute <strong>QRC 1</strong> (or <strong>QRC 2</strong> if in progress).</li>
+<li>No current risk → continue to Step 3.</li>
+</ul></li>
+<li><strong>CARE.</strong> Thank the Airman for talking with you. Do not express anger that they did not report it, and do not question why. Ask: "What helped you get through it? Who is supporting you now?"</li>
+<li><strong>Ask about care since the attempt.</strong> Were they seen at an ER or hospital? Are they in treatment now? Do they have a safety plan? Are firearms and medications secured at home?</li>
+<li><strong>Connect (ESCORT/warm handoff).</strong> Offer an introduction to the chaplain and the DPH the same day or within 24 hours. Make the call together with the Airman when you can.</li>
+<li><strong>Notify the chain.</strong> Supervisor → Flight → First Sergeant and Squadron Commander. The Squadron Commander reports with the approximate date, known details, and current status.</li>
+<li><strong>Protect privacy.</strong> Share only with those who must act. If a Wingman reported it, thank them and remind them to keep it private.</li>
+</ol>
+</section>
+<section id="follow-up-actions-2" class="level3">
+<h3>Follow-Up Actions</h3>
+<div class="tw"><table>
+<thead>
+<tr class="header">
+<th>When</th>
+<th>Action</th>
+<th>Owner</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-label="When">Within 24 hrs</td>
+<td data-label="Action">Report submitted through the chain</td>
+<td data-label="Owner">Squadron Commander / First Sergeant</td>
+</tr>
+<tr class="even">
+<td data-label="When">Within 72 hrs</td>
+<td data-label="Action">DPH completes a risk assessment; current treatment confirmed or referral made</td>
+<td data-label="Owner">DPH</td>
+</tr>
+<tr class="odd">
+<td data-label="When">Within 72 hrs</td>
+<td data-label="Action">Chaplain pastoral contact offered (100% confidential)</td>
+<td data-label="Owner">Chaplain</td>
+</tr>
+<tr class="even">
+<td data-label="When">Within 7 days</td>
+<td data-label="Action">A&amp;FRPM referral for stressors behind the attempt (finances, employment, family, legal)</td>
+<td data-label="Owner">First Sergeant</td>
+</tr>
+<tr class="odd">
+<td data-label="When">First 30–90 days</td>
+<td data-label="Action">Supervisor check-ins at least weekly; twice weekly if the attempt was within the last 90 days</td>
+<td data-label="Owner">Supervisor</td>
+</tr>
+<tr class="even">
+<td data-label="When">Each UTA</td>
+<td data-label="Action">Private check-in; arming, flying, and duty status reviewed with DPH and medical input</td>
+<td data-label="Owner">Flight Chief / First Sergeant</td>
+</tr>
+<tr class="odd">
+<td data-label="When">30 / 60 / 90 days</td>
+<td data-label="Action">Command status review</td>
+<td data-label="Owner">Squadron Commander</td>
+</tr>
+</tbody>
+</table></div>
+</section>
+<section id="actions-by-echelon-2" class="level3">
+<h3>Actions by Echelon</h3>
+<div class="tw"><table>
+<thead>
+<tr class="header">
+<th>Echelon</th>
+<th>Immediate (first 24 hrs)</th>
+<th>Follow-Up</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-label="Echelon">Section / Flight (Wingman, Supervisor, Flight Chief, Flight Commander)</td>
+<td data-label="Immediate (first 24 hrs)">Same-day contact; assess current risk; protect privacy; notify the First Sergeant</td>
+<td data-label="Follow-Up">Weekly check-ins (twice weekly if within 90 days of the attempt); maintain the tracker</td>
+</tr>
+<tr class="even">
+<td data-label="Echelon">Squadron (Commander, First Sergeant, Superintendent)</td>
+<td data-label="Immediate (first 24 hrs)">Report through the chain; confirm chaplain and DPH contact within 24 hrs</td>
+<td data-label="Follow-Up">Confirm current treatment; review arming, flying, and duty status with DPH and medical; 30/60/90-day reviews</td>
+</tr>
+<tr class="odd">
+<td data-label="Echelon">Group (Group Commander, Group Superintendent)</td>
+<td data-label="Immediate (first 24 hrs)">Informed by the Squadron Commander; confirm the squadron has the resources it needs</td>
+<td data-label="Follow-Up">Track the case (need-to-know); review at each UTA</td>
+</tr>
+<tr class="even">
+<td data-label="Echelon">Wing (Wing Commander, Vice Commander, Command Chief, Wing Chaplain, DPH, VPI, A&amp;FRPM, Command Post)</td>
+<td data-label="Immediate (first 24 hrs)">Informed per Wing reporting requirements; DPH available for consult</td>
+<td data-label="Follow-Up">Confirm a care plan is in place; ensure the Airman is not overlooked if they change units; include in Wing trend data</td>
+</tr>
+</tbody>
+</table></div>
+<p>A past attempt is the strongest single predictor of future suicide risk, even when the Airman now appears well. Keep the Airman on the leader watch list until the DPH and Squadron Commander agree to step down.</p>
+</section>
+</section>
+<section id="qrc-4-death-by-suicide" class="level2">
+<h2>QRC 4: Death by Suicide</h2>
+<p><strong>Condition:</strong> An Airman is found dead or is reported dead, and suicide is suspected. This applies during a UTA, on orders, or off duty in the civilian community. It also applies when the unit learns of the death from family, law enforcement, the coroner, or social media.</p>
+<p><strong>Standard:</strong> 911 is called and the scene is left for law enforcement. The Squadron Commander is notified and reports through the Command Post and chain within 24 hours. The family is notified only through official casualty channels. Survivors in the unit and the family receive immediate and ongoing care.</p>
+<div class="chap"><p><strong>Chaplain in the initial assessment:</strong> Call the Wing Chaplain Corps immediately after 911 and the command team. Leaders may use the chaplain in two ways:</p>
+<ul>
+<li><strong>Support:</strong> The chaplain supports the leader on scene, accompanies the official family notification, and leads unit ministry, memorial, and family care.</li>
+<li><strong>Assessment:</strong> The chaplain makes the initial assessment of the Airmen most affected (whoever found the Airman, close friends, the flight, Airmen with prior ideation or attempts) and tells the leader who needs DPH follow-up now.</li>
+</ul>
+<p>If no Wing Chaplain is available, call the on-call chaplain through the Wing Command Post or the State Chaplain's office at JFHQ. Request additional chaplains early; one chaplain cannot cover the family, the scene, and the unit at once.</p></div>
+<section id="immediate-actions-airman-or-leader-who-discovers-or-learns-of-the-death" class="level3">
+<h3>Immediate Actions (Airman or Leader Who Discovers or Learns of the Death)</h3>
+<ol type="1">
+<li><strong>Call 911.</strong> If there is any doubt that the Airman is dead, begin first aid and CPR until EMS takes over. On base, also notify Security Forces and the Command Post.</li>
+<li><strong>Leave the scene for law enforcement.</strong> Do not move the Airman or disturb the area once death is clear. Keep others out. Do not photograph or post anything.</li>
+<li><strong>Notify the command team immediately.</strong> First Sergeant and Squadron Commander by phone. The Squadron Commander notifies the Group Commander and the Command Post right away.</li>
+<li><strong>Call the Wing Chaplain Corps.</strong> Request a chaplain at the scene or at the base, and for the family notification.</li>
+<li><strong>Care for the Airman who found them.</strong> Never leave that Airman alone. Remove them from the scene once law enforcement releases them. The chaplain and DPH see them that day.</li>
+<li><strong>Do not notify the family yourself.</strong> Family notification is made in person by the official notification team, with a chaplain, through the Force Support Squadron casualty office and JFHQ. If civilian authorities have already told the family, the command still makes official contact through casualty channels. Never notify by phone, text, or social media.</li>
+<li><strong>Control information.</strong> Say only "died" until the coroner or medical examiner rules on the cause. Do not share the method, speculate, or name the Airman on social media or in group chats before the family is notified.</li>
+<li><strong>Gather the unit when ready.</strong> After family notification, the Squadron Commander and chaplain inform the unit in person, in small groups when possible, with the DPH present.</li>
+</ol>
+</section>
+<section id="follow-up-actions-postvention" class="level3">
+<h3>Follow-Up Actions (Postvention)</h3>
+<div class="tw"><table>
+<thead>
+<tr class="header">
+<th>When</th>
+<th>Action</th>
+<th>Owner</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-label="When">Within 24 hrs</td>
+<td data-label="Action">Report through the Command Post and chain; JFHQ notified per state policy</td>
+<td data-label="Owner">Squadron Commander / First Sergeant</td>
+</tr>
+<tr class="even">
+<td data-label="When">Within 24 hrs</td>
+<td data-label="Action">Official family notification through casualty channels; Casualty Assistance Representative assigned</td>
+<td data-label="Owner">Squadron Commander / FSS</td>
+</tr>
+<tr class="odd">
+<td data-label="When">Within 24 hrs</td>
+<td data-label="Action">Unit informed in person; chaplain and DPH present; crisis numbers given to every Airman</td>
+<td data-label="Owner">Squadron Commander / Chaplain</td>
+</tr>
+<tr class="even">
+<td data-label="When">24–72 hrs</td>
+<td data-label="Action">Chaplain and DPH assess the most affected Airmen; group debrief and individual care offered</td>
+<td data-label="Owner">Chaplain / DPH</td>
+</tr>
+<tr class="odd">
+<td data-label="When">24–72 hrs</td>
+<td data-label="Action">Supervisors contact every Airman in the flight by phone or in person, including those not at the UTA</td>
+<td data-label="Owner">First Sergeant / Supervisors</td>
+</tr>
+<tr class="even">
+<td data-label="When">First week</td>
+<td data-label="Action">Command reaches out to the family with condolences; family connected to Air Force Families Forever and TAPS</td>
+<td data-label="Owner">Squadron Commander / Chaplain</td>
+</tr>
+<tr class="odd">
+<td data-label="When">First 2 weeks</td>
+<td data-label="Action">Unit memorial ceremony coordinated with the family's wishes; military funeral honors requested if the family wants them</td>
+<td data-label="Owner">Squadron Commander / Chaplain</td>
+</tr>
+<tr class="even">
+<td data-label="When">First 30 days</td>
+<td data-label="Action">Heightened watch on at-risk Airmen (close friends, flight, prior ideation or attempts); check-ins at least weekly</td>
+<td data-label="Owner">Flight Commander / First Sergeant</td>
+</tr>
+<tr class="odd">
+<td data-label="When">As required</td>
+<td data-label="Action">Line of Duty determination and other required investigations initiated per Air Force and state guidance</td>
+<td data-label="Owner">Squadron Commander</td>
+</tr>
+<tr class="even">
+<td data-label="When">30 / 60 / 90 days</td>
+<td data-label="Action">Unit check on how Airmen are coping; leaders also checked on</td>
+<td data-label="Owner">Squadron Commander / Chaplain</td>
+</tr>
+<tr class="odd">
+<td data-label="When">Anniversary and holidays</td>
+<td data-label="Action">Chaplain and leaders reach out to the family and the closest Airmen</td>
+<td data-label="Owner">Chaplain / Squadron Commander</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Safe messaging:</strong> Speak about the Airman's life, not the method. Do not describe the death as brave, peaceful, or a solution. Say "died by suicide," not "committed suicide." Close every unit message with how to get help: Wing Chaplain, DPH, 988 (press 1).</p>
+</section>
+<section id="actions-by-echelon-3" class="level3">
+<h3>Actions by Echelon</h3>
+<div class="tw"><table>
+<thead>
+<tr class="header">
+<th>Echelon</th>
+<th>Immediate (first 24 hrs)</th>
+<th>Follow-Up</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-label="Echelon">Section / Flight (Wingman, Supervisor, Flight Chief, Flight Commander)</td>
+<td data-label="Immediate (first 24 hrs)">911; leave the scene for law enforcement; notify the First Sergeant; stay with the Airman who found them; control information</td>
+<td data-label="Follow-Up">Contact every Airman in the flight; heightened watch on at-risk Airmen; support Wingmen at the funeral and memorial</td>
+</tr>
+<tr class="even">
+<td data-label="Echelon">Squadron (Commander, First Sergeant, Superintendent)</td>
+<td data-label="Immediate (first 24 hrs)">Notify Group and the Command Post; report within 24 hrs; coordinate official family notification; inform the unit in person with chaplain and DPH</td>
+<td data-label="Follow-Up">Memorial ceremony; personal effects handled through casualty channels; postvention plan; 30/60/90-day checks</td>
+</tr>
+<tr class="odd">
+<td data-label="Echelon">Group (Group Commander, Group Superintendent)</td>
+<td data-label="Immediate (first 24 hrs)">Group Commander informed immediately; calls the Squadron Commander and offers support</td>
+<td data-label="Follow-Up">Condolence contact with the family; attend the memorial and funeral; ensure investigations are started; track postvention</td>
+</tr>
+<tr class="even">
+<td data-label="Echelon">Wing (Wing Commander, Vice Commander, Command Chief, Wing Chaplain, DPH, VPI, A&amp;FRPM, Command Post)</td>
+<td data-label="Immediate (first 24 hrs)">Wing Commander informed per Wing reporting requirements; JFHQ notified; Wing Chaplain coordinates chaplain coverage; DPH leads postvention; Public Affairs prepares for media inquiries</td>
+<td data-label="Follow-Up">Behavioral health surge to the unit; watch for clusters across the wing; fatality review and lessons learned through the Community Action Board; support leaders who are grieving</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Family support:</strong> The Casualty Assistance Representative is the family's main point of contact for benefits and arrangements. Connect the family to Air Force Families Forever and to TAPS (Tragedy Assistance Program for Survivors, 24/7 at <a href="tel:18009598277">800-959-8277</a>). The chaplain remains the family's link to the unit.</p>
+</section>
+</section>
+<section id="resources-and-roles" class="level2">
+<h2>Resources and Roles</h2>
+<p>Each helping professional plays a different role. Leaders should know who to call, what each one does, and what each one can keep confidential.</p>
+<div class="tw"><table>
+<thead>
+<tr class="header">
+<th>Resource</th>
+<th>Role in These QRCs</th>
+<th>Confidentiality</th>
+<th>Wing Contact (fill in)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-label="Resource">Wing Chaplain / Religious Affairs Airman (RST)</td>
+<td data-label="Role in These QRCs">Initial assessment (support the leader or conduct it), immediate presence, pastoral care, family support, witness and unit care after an attempt or death</td>
+<td data-label="Confidentiality">100% confidential (privileged communication)</td>
+<td data-label="Wing Contact (fill in)"></td>
+</tr>
+<tr class="even">
+<td data-label="Resource">Director of Psychological Health (DPH)</td>
+<td data-label="Role in These QRCs">Risk assessment, safety planning, crisis counseling, referral to civilian care, discharge coordination, postvention lead</td>
+<td data-label="Confidentiality">Limited; safety risks are shared with command</td>
+<td data-label="Wing Contact (fill in)"></td>
+</tr>
+<tr class="odd">
+<td data-label="Resource">Medical Group / Flight Surgeon</td>
+<td data-label="Role in These QRCs">Duty limiting status, flying status (DNIF), return-to-duty medical input</td>
+<td data-label="Confidentiality">Limited; command receives duty-relevant information</td>
+<td data-label="Wing Contact (fill in)"></td>
+</tr>
+<tr class="even">
+<td data-label="Resource">Violence Prevention Integrator (VPI)</td>
+<td data-label="Role in These QRCs">Prevention training, trend analysis, postvention planning with the Community Action Board</td>
+<td data-label="Confidentiality">Not a counseling resource</td>
+<td data-label="Wing Contact (fill in)"></td>
+</tr>
+<tr class="odd">
+<td data-label="Resource">Airman &amp; Family Readiness Program Manager (A&amp;FRPM)</td>
+<td data-label="Role in These QRCs">Financial, employment, legal, housing, and family-program support for the stressors behind a crisis</td>
+<td data-label="Confidentiality">Program-dependent</td>
+<td data-label="Wing Contact (fill in)"></td>
+</tr>
+<tr class="even">
+<td data-label="Resource">Military and Family Life Counselor (MFLC)</td>
+<td data-label="Role in These QRCs">Short-term non-medical counseling for Airmen and families</td>
+<td data-label="Confidentiality">Confidential, except safety and duty-to-warn</td>
+<td data-label="Wing Contact (fill in)"></td>
+</tr>
+<tr class="odd">
+<td data-label="Resource">Wing Command Post</td>
+<td data-label="Role in These QRCs">24/7 notification point; reaches the on-call chaplain and command</td>
+<td data-label="Confidentiality">n/a</td>
+<td data-label="Wing Contact (fill in)"></td>
+</tr>
+<tr class="even">
+<td data-label="Resource">911 / nearest ER</td>
+<td data-label="Role in These QRCs">Imminent danger, attempt in progress, medical emergency</td>
+<td data-label="Confidentiality">n/a</td>
+<td data-label="Wing Contact (fill in)">Nearest ER:</td>
+</tr>
+<tr class="odd">
+<td data-label="Resource">988 Suicide and Crisis Lifeline</td>
+<td data-label="Role in These QRCs">24/7 crisis line: call <a href="tel:988">988</a> and press 1 (Military/Veterans Crisis Line), or text <a href="sms:838255">838255</a></td>
+<td data-label="Confidentiality">Confidential</td>
+<td data-label="Wing Contact (fill in)"></td>
+</tr>
+<tr class="even">
+<td data-label="Resource">Military OneSource</td>
+<td data-label="Role in These QRCs">24/7 non-medical counseling and referrals: <a href="tel:18003429647">800-342-9647</a></td>
+<td data-label="Confidentiality">Confidential</td>
+<td data-label="Wing Contact (fill in)"></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Leader role by echelon:</strong></p>
+<div class="tw"><table>
+<thead>
+<tr class="header">
+<th>Echelon</th>
+<th>Leaders</th>
+<th>Responsibility</th>
+<th>Chaplain and Behavioral Health Support</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-label="Echelon">Section / Element</td>
+<td data-label="Leaders">Wingman, Supervisor</td>
+<td data-label="Responsibility">Know your Airmen's baseline. Execute ACE. Run inter-UTA check-ins. First to notice change.</td>
+<td data-label="Chaplain and Behavioral Health Support">Wing Chaplain; 988</td>
+</tr>
+<tr class="even">
+<td data-label="Echelon">Flight</td>
+<td data-label="Leaders">Flight Chief, Flight Commander</td>
+<td data-label="Responsibility">Own the flight watch list and follow-up tracker. Ensure warm handoffs. Exercise the QRCs. Fight stigma.</td>
+<td data-label="Chaplain and Behavioral Health Support">Wing Chaplain; DPH</td>
+</tr>
+<tr class="odd">
+<td data-label="Echelon">Squadron</td>
+<td data-label="Leaders">Squadron Commander, First Sergeant, Superintendent</td>
+<td data-label="Responsibility">Report through the chain. Decide arming, flying, and duty status with DPH and medical input. Lead 30/60/90-day reviews. Notify the emergency contact.</td>
+<td data-label="Chaplain and Behavioral Health Support">Wing Chaplain; DPH; MFLC; A&amp;FRPM</td>
+</tr>
+<tr class="even">
+<td data-label="Echelon">Group</td>
+<td data-label="Leaders">Group Commander, Group Superintendent</td>
+<td data-label="Responsibility">Receive reports from squadrons. Track cases across the group. Resource squadrons. Ensure postvention after an attempt or death.</td>
+<td data-label="Chaplain and Behavioral Health Support">Wing Chaplain; DPH</td>
+</tr>
+<tr class="odd">
+<td data-label="Echelon">Wing</td>
+<td data-label="Leaders">Wing Commander, Vice Commander, Command Chief, Wing staff</td>
+<td data-label="Responsibility">Set reporting requirements and policy. Ensure case management and clinical oversight. Run trend analysis through the Community Action Board. Direct postvention support. Notify JFHQ.</td>
+<td data-label="Chaplain and Behavioral Health Support">Wing Chaplain Corps; DPH; VPI; A&amp;FRPM</td>
+</tr>
+</tbody>
+</table></div>
+<p>Post the contact column on every squadron's board and in each leader's phone before the next UTA.</p>
+</section>
+<section id="reporting-and-leader-follow-up-checklist" class="level2">
+<h2>Reporting and Leader Follow-Up Checklist</h2>
+<p>Every ideation, attempt, or discovered prior attempt is reported by the Squadron Commander upon notification. Notifications move Supervisor → Flight → First Sergeant and Squadron Commander → Group → Wing (through the Command Post) → JFHQ per Wing and state reporting requirements. Each level confirms receipt and asks the level below what it needs.</p>
+<div class="tw"><table>
+<thead>
+<tr class="header">
+<th>Event</th>
+<th>SIR Required</th>
+<th>Must Include</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-label="Event">Suicidal ideation</td>
+<td data-label="SIR Required">Yes, upon notification</td>
+<td data-label="Must Include">Thoughts of ending life, with or without a plan; means; actions taken; current location and status</td>
+</tr>
+<tr class="even">
+<td data-label="Event">Suicide attempt</td>
+<td data-label="SIR Required">Yes, upon notification</td>
+<td data-label="Must Include">Time, location, method, first aid and EMS response, hospital, emergency contact status</td>
+</tr>
+<tr class="odd">
+<td data-label="Event">Prior attempt discovered</td>
+<td data-label="SIR Required">Yes, upon notification</td>
+<td data-label="Must Include">Approximate date, how discovered, current risk assessment, care in place</td>
+</tr>
+<tr class="even">
+<td data-label="Event">Death by suicide</td>
+<td data-label="SIR Required">Yes, within 24 hours</td>
+<td data-label="Must Include">Call 911 and notify the command team first; then report; execute QRC 4</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>First Sergeant checklist (copy for each Airman):</strong></p>
+<ul class="task-list">
+<li><label><input type="checkbox" />Airman never left alone until warm handoff</label></li>
+<li><label><input type="checkbox" />Lethal means separated (personal firearms, ammunition, medications); arming duties pulled</label></li>
+<li><label><input type="checkbox" />Squadron Commander notified; report submitted</label></li>
+<li><label><input type="checkbox" />Chaplain contacted</label></li>
+<li><label><input type="checkbox" />DPH risk assessment and safety plan complete</label></li>
+<li><label><input type="checkbox" />A&amp;FRPM referral made for underlying stressors</label></li>
+<li><label><input type="checkbox" />Family or trusted contact briefed on risk, safety plan, and 988</label></li>
+<li><label><input type="checkbox" />Inter-UTA check-in cadence set (days and leader assigned)</label></li>
+<li><label><input type="checkbox" />Return-to-duty plan set with DPH and medical (duty limits, arming and flying status, Wingman)</label></li>
+<li><label><input type="checkbox" />30-day review complete</label></li>
+<li><label><input type="checkbox" />60-day review complete</label></li>
+<li><label><input type="checkbox" />90-day review complete; monitoring continued or stepped down</label></li>
+</ul>
+<p><strong>Command checklist (Squadron through Wing):</strong></p>
+<ul class="task-list">
+<li><label><input type="checkbox" />Squadron: report submitted and phone notification made to Group and the Command Post</label></li>
+<li><label><input type="checkbox" />Squadron: arming, flying, and duty status decided with DPH and medical input</label></li>
+<li><label><input type="checkbox" />Group: case tracked (need-to-know); squadron asked what it needs</label></li>
+<li><label><input type="checkbox" />Group: postvention offered to the squadron after any attempt or death</label></li>
+<li><label><input type="checkbox" />Wing: Command Post notification complete; JFHQ notified per state policy</label></li>
+<li><label><input type="checkbox" />Wing: DPH case management confirmed</label></li>
+<li><label><input type="checkbox" />Wing: Wing Chaplain support offered to the squadron</label></li>
+<li><label><input type="checkbox" />Wing: trends reviewed through the Community Action Board</label></li>
+<li><label><input type="checkbox" />All levels: 30/60/90-day reviews held at the right level; case closed only by agreement of the Squadron Commander and DPH</label></li>
+</ul>
+<p>Keep this tracker in a secure, need-to-know location, not on a shared drive or in a group chat.</p>
+</section>
+</main>
+<footer>
+<div class="asof">As of 15 December 2026</div>
+<p>Need-to-know. Protect Airman privacy. Checklists on this page are not saved.</p>
+<p>Pennsylvania Air National Guard</p>
+</footer>
+</body>
+</html>
